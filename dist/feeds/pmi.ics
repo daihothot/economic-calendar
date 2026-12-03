@@ -615,8 +615,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-03@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20260331T093000
 DTEND;TZID=Asia/Shanghai:20260331T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -859,8 +859,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-04@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20260430T093000
 DTEND;TZID=Asia/Shanghai:20260430T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -876,14 +876,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -1054,8 +1056,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-05@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20260531T093000
 DTEND;TZID=Asia/Shanghai:20260531T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1071,14 +1073,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -1249,8 +1253,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-06@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20260630T093000
 DTEND;TZID=Asia/Shanghai:20260630T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1266,14 +1270,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -1494,8 +1500,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-07@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20260731T093000
 DTEND;TZID=Asia/Shanghai:20260731T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1511,14 +1517,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -1689,8 +1697,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-08@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112314
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112315
 DTSTART;TZID=Asia/Shanghai:20260831T093000
 DTEND;TZID=Asia/Shanghai:20260831T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1706,14 +1714,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -1884,8 +1894,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-09@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112314
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112315
 DTSTART;TZID=Asia/Shanghai:20260930T093000
 DTEND;TZID=Asia/Shanghai:20260930T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1901,14 +1911,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -2127,8 +2139,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-10@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112314
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112315
 DTSTART;TZID=Asia/Shanghai:20261031T093000
 DTEND;TZID=Asia/Shanghai:20261031T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2144,14 +2156,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -2322,8 +2336,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20261130T093000
 DTEND;TZID=Asia/Shanghai:20261130T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2339,14 +2353,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -2565,8 +2581,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-12@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261130T081011Z
-SEQUENCE:2026112313
+LAST-MODIFIED:20261203T070704Z
+SEQUENCE:2026112314
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2582,14 +2598,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
