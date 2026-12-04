@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 139,
-  "updatedAt": "2026-12-04T07:52:17.156Z",
+  "revision": 140,
+  "updatedAt": "2026-12-04T20:45:26.450Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1548,8 +1548,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1571,7 +1571,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1599,8 +1599,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,7 +1622,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1650,8 +1650,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,7 +1673,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1701,8 +1701,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,7 +1724,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1752,8 +1752,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,7 +1775,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1803,8 +1803,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,7 +1826,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1854,8 +1854,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,7 +1877,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1905,8 +1905,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,7 +1928,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1956,8 +1956,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 66,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 67,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,7 +1979,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -4303,8 +4303,8 @@
       }
     },
     "jp-cpi-2026-11": {
-      "revision": 20,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 21,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4315,8 +4315,8 @@
         "status": "pending",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
@@ -4334,8 +4334,8 @@
       }
     },
     "jp-cpi-2026-12": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4346,8 +4346,8 @@
         "status": "pending",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
@@ -4356,16 +4356,16 @@
         "status": "unavailable",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
       }
     },
     "jp-cpi-2027-01": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4376,8 +4376,8 @@
         "status": "pending",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
@@ -4386,16 +4386,16 @@
         "status": "unavailable",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
       }
     },
     "jp-cpi-2027-02": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4406,8 +4406,8 @@
         "status": "pending",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
@@ -4416,16 +4416,16 @@
         "status": "unavailable",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 CPI 同比（除生鲜食品）：本次自动获取失败",
-          "核心核心 CPI 同比（除生鲜食品及能源）：本次自动获取失败"
+          "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心核心 CPI 同比（除生鲜食品及能源）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "日本总务省统计局（经 DBnomics 获取）",
         "sourceUrl": "https://www.stat.go.jp/english/data/cpi/"
       }
     },
     "jp-gdp-2025-q4-first": {
-      "revision": 10,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 11,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4435,7 +4435,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4443,15 +4443,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2025-q4-second": {
-      "revision": 10,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 11,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4461,7 +4461,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4469,15 +4469,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q1-first": {
-      "revision": 10,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 11,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4487,7 +4487,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4495,15 +4495,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q1-second": {
-      "revision": 10,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 11,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4513,7 +4513,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4521,15 +4521,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q2-first": {
-      "revision": 11,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 12,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4539,7 +4539,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4547,15 +4547,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q2-second": {
-      "revision": 11,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 12,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4565,7 +4565,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4573,15 +4573,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q3-first": {
-      "revision": 11,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 12,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4591,7 +4591,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4599,15 +4599,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q3-second": {
-      "revision": 10,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 11,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4617,7 +4617,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4625,15 +4625,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q4-first": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4643,7 +4643,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4651,15 +4651,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q4-second": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4669,7 +4669,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4677,15 +4677,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2027-q1-second": {
-      "revision": 4,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4695,7 +4695,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4703,7 +4703,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -6215,8 +6215,8 @@
       }
     },
     "us-fomc-2026-12-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6237,7 +6237,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6287,8 +6287,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6309,7 +6309,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6359,8 +6359,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6381,7 +6381,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6431,8 +6431,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6453,7 +6453,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6503,8 +6503,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6525,7 +6525,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6575,8 +6575,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6597,7 +6597,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6647,8 +6647,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 90,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 91,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6669,7 +6669,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6719,8 +6719,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 19,
-      "updatedAt": "2026-12-04T07:52:17.156Z",
+      "revision": 20,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6741,7 +6741,7 @@
           "联邦基金目标区间下限：3.75%",
           "联邦基金目标区间上限：4.00%"
         ],
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -8353,8 +8353,8 @@
       }
     },
     "us-nfp-2026-09": {
-      "revision": 4,
-      "updatedAt": "2026-11-06T19:20:57.802Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8364,7 +8364,7 @@
       "actual": {
         "status": "available",
         "lines": [
-          "非农就业变动：+60千人",
+          "非农就业变动：+3千人",
           "失业率：4.2%",
           "平均时薪同比：3.2%"
         ],
@@ -8385,8 +8385,8 @@
       }
     },
     "us-nfp-2026-10": {
-      "revision": 4,
-      "updatedAt": "2026-11-06T19:20:57.802Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8396,9 +8396,9 @@
       "actual": {
         "status": "available",
         "lines": [
-          "非农就业变动：+165千人",
+          "非农就业变动：+144千人",
           "失业率：4.1%",
-          "平均时薪同比：3.1%"
+          "平均时薪同比：3.2%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8407,7 +8407,7 @@
       "previous": {
         "status": "available",
         "lines": [
-          "非农就业变动：+60千人",
+          "非农就业变动：+3千人",
           "失业率：4.2%",
           "平均时薪同比：3.2%"
         ],
@@ -8417,8 +8417,8 @@
       }
     },
     "us-nfp-2026-11": {
-      "revision": 4,
-      "updatedAt": "2026-11-06T19:20:57.802Z",
+      "revision": 5,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8426,21 +8426,22 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "available",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：-6千人",
+          "失业率：4.0%",
+          "平均时薪同比：3.0%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       },
       "previous": {
         "status": "available",
         "lines": [
-          "非农就业变动：+165千人",
+          "非农就业变动：+144千人",
           "失业率：4.1%",
-          "平均时薪同比：3.1%"
+          "平均时薪同比：3.2%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8448,8 +8449,8 @@
       }
     },
     "us-nfp-2026-12": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8459,27 +8460,28 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       },
       "previous": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：-6千人",
+          "失业率：4.0%",
+          "平均时薪同比：3.0%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-01": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8489,9 +8491,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8499,17 +8501,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-02": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8519,9 +8521,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8529,17 +8531,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-03": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8549,9 +8551,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8559,17 +8561,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-04": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8579,9 +8581,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8589,17 +8591,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-05": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8609,9 +8611,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8619,17 +8621,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-06": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8639,9 +8641,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8649,17 +8651,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-07": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8669,9 +8671,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8679,17 +8681,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-08": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8699,9 +8701,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8709,17 +8711,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-09": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8729,9 +8731,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8739,17 +8741,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-10": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8759,9 +8761,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8769,17 +8771,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
       }
     },
     "us-nfp-2027-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-04T20:45:26.450Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8789,9 +8791,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
@@ -8799,9 +8801,9 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/news.release/empsit.toc.htm"
