@@ -3752,8 +3752,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261203T070704Z
-SEQUENCE:2026112322
+LAST-MODIFIED:20261204T075217Z
+SEQUENCE:2026112323
 DTSTART;TZID=Asia/Tokyo:20261218T083000
 DTEND;TZID=Asia/Tokyo:20261218T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4003,8 +4003,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261203T070704Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261204T075217Z
+SEQUENCE:2026112505
 DTSTART;TZID=Asia/Tokyo:20270122T083000
 DTEND;TZID=Asia/Tokyo:20270122T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4021,17 +4021,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
  国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：本
+ 次自动获取失败\n核心核心 CPI 同比（除生鲜食品及能源
+ ）：本次自动获取失败\n数据来源：日本总务省统计局（
+ 经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🏛
+ ️ 官方来源：\n日本总务省统计局（Statistics Bureau of Japan
+ ）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方日程：\nhtt
+ ps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日程状态：\n
+ 依据日本总务省统计局 CPI 发布日程整理；目前仅公布至
+  2027 年 2 月数据（3 月 19 日），余下月份待官方滚动公
+ 布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -4261,8 +4260,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261203T070704Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261204T075217Z
+SEQUENCE:2026112505
 DTSTART;TZID=Asia/Tokyo:20270219T083000
 DTEND;TZID=Asia/Tokyo:20270219T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4279,17 +4278,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
  国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：本
+ 次自动获取失败\n核心核心 CPI 同比（除生鲜食品及能源
+ ）：本次自动获取失败\n数据来源：日本总务省统计局（
+ 经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🏛
+ ️ 官方来源：\n日本总务省统计局（Statistics Bureau of Japan
+ ）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方日程：\nhtt
+ ps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日程状态：\n
+ 依据日本总务省统计局 CPI 发布日程整理；目前仅公布至
+  2027 年 2 月数据（3 月 19 日），余下月份待官方滚动公
+ 布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -4519,8 +4517,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261203T070704Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261204T075217Z
+SEQUENCE:2026112505
 DTSTART;TZID=Asia/Tokyo:20270319T083000
 DTEND;TZID=Asia/Tokyo:20270319T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4537,17 +4535,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
  国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：本
+ 次自动获取失败\n核心核心 CPI 同比（除生鲜食品及能源
+ ）：本次自动获取失败\n数据来源：日本总务省统计局（
+ 经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🏛
+ ️ 官方来源：\n日本总务省统计局（Statistics Bureau of Japan
+ ）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方日程：\nhtt
+ ps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日程状态：\n
+ 依据日本总务省统计局 CPI 发布日程整理；目前仅公布至
+  2027 年 2 月数据（3 月 19 日），余下月份待官方滚动公
+ 布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
