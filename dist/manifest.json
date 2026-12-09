@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-11-25",
-  "sourceSha256": "517ebcb38dcdc7273080a93b3499dba65120877ea32d84c0e916dd8b63b5b226",
+  "sourceSha256": "ec165203dc431ebdb1f9f5b25213aafe92e743c79824d5f07687419aac4f9349",
   "sourceFiles": [
     "events-2026.json",
     "events-2027.json",
@@ -17,19 +17,19 @@
       "fileName": "economic-calendar-pro.ics",
       "name": "全球高影响财经日历 Pro",
       "eventCount": 397,
-      "sha256": "e9e410bb24ac9b2cecedc52f8fcb080fb0c377b451ec61a857457111c8403ea7"
+      "sha256": "e368520713203031e33aad2ad092436a48c662d781d42e83d9df780f67dfbd9d"
     },
     {
       "fileName": "feeds/us.ics",
       "name": "美国高影响财经日历 Pro",
       "eventCount": 218,
-      "sha256": "e56d0dde9a8a6b423e08ca2e21bbf9ea7021e8f7637fba895d112f088baf4584"
+      "sha256": "7cb27669a37293b1f2d771ea59da08260564c9383142f95d2a35ec0e20b1c908"
     },
     {
       "fileName": "feeds/eurozone.ics",
       "name": "欧元区高影响财经日历 Pro",
       "eventCount": 76,
-      "sha256": "ba96cbf4cbc0b80ea3227f1f7e26853b987976e02a198d41db4cc331166bea9f"
+      "sha256": "57c7ff1acd4b71aa3d895b1db233f61a5ae1d564338792e1b189d0dd03a0ece1"
     },
     {
       "fileName": "feeds/japan.ics",
@@ -47,7 +47,7 @@
       "fileName": "feeds/central-bank.ics",
       "name": "央行政策事件 Pro",
       "eventCount": 124,
-      "sha256": "b1d2a0455163b539758a6107c601fdaddf7890534ca45ac524639278c27ead22"
+      "sha256": "51c834a69800c1634d6bbea6ccf30d60cdf3c1aa74dca7c2fda3a26178d9fff7"
     },
     {
       "fileName": "feeds/inflation.ics",
@@ -77,13 +77,13 @@
       "fileName": "2026_中文财经日历_全球高影响_Pro.ics",
       "name": "2026 中文财经日历（全球高影响 Pro）",
       "eventCount": 249,
-      "sha256": "9eebe201156b76f42e95258be0244141bfebf2f3f85e56fe76dd9d2b2589a233"
+      "sha256": "db93f3129848fd173194f53c45efc504136743a5d9f4260c653b3ea99a478074"
     },
     {
       "fileName": "2026_中文财经日历_US_高影响_Pro.ics",
       "name": "2026 中文财经日历（美国高影响 Pro）",
       "eventCount": 125,
-      "sha256": "b8a9fb9adf4f93ada3f3399f4f77e170943ec2a96431519d5d52269697dfc6d6"
+      "sha256": "d928a7dfe4352cc1b0732ba1ae42d1d02277582b1ea6d46e0454503e09a0f623"
     }
   ]
 }
