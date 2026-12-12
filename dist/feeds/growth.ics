@@ -1855,8 +1855,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2026-q3@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112307
+LAST-MODIFIED:20261212T054958Z
+SEQUENCE:2026112308
 DTSTART;TZID=Europe/Brussels:20261030T110000
 DTEND;TZID=Europe/Brussels:20261030T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -1874,7 +1874,7 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  01\n数据来源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps:
  //ec.europa.eu/eurostat/web/national-accounts\n\n🔮 预测值：\n官方
  数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP 环比
- （当前官方修订值）：+0.6%\n数据期：2026-04-01\n数据来源
+ （当前官方修订值）：+0.7%\n数据期：2026-04-01\n数据来源
  ：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/e
  urostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计局
  （Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n

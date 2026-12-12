@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 147,
-  "updatedAt": "2026-12-10T14:24:23.463Z",
+  "revision": 148,
+  "updatedAt": "2026-12-12T05:49:58.983Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -94,8 +94,8 @@
       }
     },
     "cn-cpi-ppi-2026-03": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -106,7 +106,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -123,8 +123,8 @@
       }
     },
     "cn-cpi-ppi-2026-04": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -135,7 +135,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -144,15 +144,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-05": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -163,7 +163,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -172,15 +172,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-06": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -191,7 +191,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -200,15 +200,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-07": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -219,7 +219,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -228,15 +228,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-08": {
-      "revision": 25,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -247,7 +247,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -256,15 +256,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-09": {
-      "revision": 26,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 27,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -275,7 +275,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -284,15 +284,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-10": {
-      "revision": 26,
-      "updatedAt": "2026-12-03T07:07:04.135Z",
+      "revision": 27,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -303,7 +303,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -312,15 +312,15 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
       }
     },
     "cn-cpi-ppi-2026-11": {
-      "revision": 26,
-      "updatedAt": "2026-12-09T03:44:50.836Z",
+      "revision": 27,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -331,7 +331,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -340,7 +340,7 @@
         "status": "unavailable",
         "lines": [
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）",
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-02-01）"
+          "PPI 同比：本次自动获取失败"
         ],
         "sourceName": "中国国家统计局（NBS，经 DBnomics 获取）",
         "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/"
@@ -1548,8 +1548,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1571,7 +1571,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1599,8 +1599,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,7 +1622,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1650,8 +1650,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,7 +1673,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1701,8 +1701,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,7 +1724,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1752,8 +1752,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,7 +1775,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1803,8 +1803,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,7 +1826,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1854,8 +1854,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,7 +1877,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1905,8 +1905,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,7 +1928,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1956,8 +1956,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 71,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 72,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,7 +1979,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -2091,8 +2091,8 @@
       }
     },
     "eu-gdp-flash-2026-q3": {
-      "revision": 4,
-      "updatedAt": "2026-11-14T06:15:44.460Z",
+      "revision": 5,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2111,7 +2111,7 @@
       "previous": {
         "status": "available",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：+0.6%"
+          "实际 GDP 环比（当前官方修订值）：+0.7%"
         ],
         "asOf": "2026-04-01",
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
@@ -6217,8 +6217,8 @@
       }
     },
     "us-fomc-2026-12-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6228,10 +6228,10 @@
       "actual": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-10",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       },
@@ -6291,8 +6291,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6310,10 +6310,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6363,8 +6363,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6382,10 +6382,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6435,8 +6435,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6454,10 +6454,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6507,8 +6507,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6526,10 +6526,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6579,8 +6579,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6598,10 +6598,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6651,8 +6651,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 96,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 97,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6670,10 +6670,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6723,8 +6723,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 25,
-      "updatedAt": "2026-12-09T20:48:49.129Z",
+      "revision": 26,
+      "updatedAt": "2026-12-12T05:49:58.983Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6742,10 +6742,10 @@
       "previous": {
         "status": "available",
         "lines": [
-          "联邦基金目标区间下限：3.75%",
-          "联邦基金目标区间上限：4.00%"
+          "联邦基金目标区间下限：4.00%",
+          "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-09",
+        "asOf": "2026-12-11",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
