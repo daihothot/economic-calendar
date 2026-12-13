@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 149,
-  "updatedAt": "2026-12-12T22:03:33.425Z",
+  "revision": 150,
+  "updatedAt": "2026-12-13T13:20:59.259Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -6291,8 +6291,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6313,7 +6313,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6363,8 +6363,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6385,7 +6385,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6435,8 +6435,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6457,7 +6457,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6507,8 +6507,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6529,7 +6529,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6579,8 +6579,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6601,7 +6601,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6651,8 +6651,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 98,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 99,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6673,7 +6673,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6723,8 +6723,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 27,
-      "updatedAt": "2026-12-12T22:03:33.425Z",
+      "revision": 28,
+      "updatedAt": "2026-12-13T13:20:59.259Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6745,7 +6745,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
