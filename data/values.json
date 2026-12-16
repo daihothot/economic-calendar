@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 152,
-  "updatedAt": "2026-12-15T10:01:28.923Z",
+  "revision": 153,
+  "updatedAt": "2026-12-16T05:54:24.995Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1548,8 +1548,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1571,7 +1571,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1599,8 +1599,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,7 +1622,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1650,8 +1650,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,7 +1673,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1701,8 +1701,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,7 +1724,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1752,8 +1752,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,7 +1775,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1803,8 +1803,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,7 +1826,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1854,8 +1854,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,7 +1877,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1905,8 +1905,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,7 +1928,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1956,8 +1956,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 73,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 74,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,7 +1979,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -6291,8 +6291,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6313,7 +6313,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6363,8 +6363,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6385,7 +6385,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6435,8 +6435,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6457,7 +6457,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6507,8 +6507,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6529,7 +6529,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6579,8 +6579,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6601,7 +6601,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6651,8 +6651,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 100,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 101,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6673,7 +6673,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6723,8 +6723,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 29,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 30,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6745,7 +6745,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -9166,8 +9166,8 @@
       }
     },
     "us-pce-2026-11": {
-      "revision": 6,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 7,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9178,8 +9178,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9197,8 +9197,8 @@
       }
     },
     "us-pce-2026-12": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9209,8 +9209,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9219,16 +9219,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-01": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9239,8 +9239,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9249,16 +9249,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-02": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9269,8 +9269,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9279,16 +9279,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-03": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9299,8 +9299,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9309,16 +9309,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-04": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9329,8 +9329,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9339,16 +9339,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-05": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9359,8 +9359,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9369,16 +9369,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-06": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9389,8 +9389,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9399,16 +9399,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-07": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9419,8 +9419,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9429,16 +9429,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-08": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9449,8 +9449,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9459,16 +9459,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-09": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9479,8 +9479,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9489,16 +9489,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-10": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9509,8 +9509,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9519,16 +9519,16 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-11": {
-      "revision": 3,
-      "updatedAt": "2026-12-15T10:01:28.923Z",
+      "revision": 4,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9539,8 +9539,8 @@
         "status": "pending",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9549,8 +9549,8 @@
         "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：本次自动获取失败",
-          "核心 PCE 环比：本次自动获取失败"
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9797,8 +9797,8 @@
       }
     },
     "us-ppi-2026-07": {
-      "revision": 5,
-      "updatedAt": "2026-11-13T19:37:53.424Z",
+      "revision": 6,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9809,7 +9809,7 @@
         "status": "available",
         "lines": [
           "PPI 同比：4.9%",
-          "PPI 环比（季调）：0.1%"
+          "PPI 环比（季调）：0.2%"
         ],
         "asOf": "2026-07-01",
         "sourceName": "美国劳工统计局（BLS）",
@@ -9827,8 +9827,8 @@
       }
     },
     "us-ppi-2026-08": {
-      "revision": 7,
-      "updatedAt": "2026-11-13T19:37:53.424Z",
+      "revision": 8,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9849,7 +9849,7 @@
         "status": "available",
         "lines": [
           "PPI 同比：4.9%",
-          "PPI 环比（季调）：0.1%"
+          "PPI 环比（季调）：0.2%"
         ],
         "asOf": "2026-07-01",
         "sourceName": "美国劳工统计局（BLS）",
@@ -9887,8 +9887,8 @@
       }
     },
     "us-ppi-2026-10": {
-      "revision": 11,
-      "updatedAt": "2026-11-13T19:37:53.424Z",
+      "revision": 12,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9898,8 +9898,8 @@
       "actual": {
         "status": "available",
         "lines": [
-          "PPI 同比：6.5%",
-          "PPI 环比（季调）：0.3%"
+          "PPI 同比：6.3%",
+          "PPI 环比（季调）：0.1%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国劳工统计局（BLS）",
@@ -9917,8 +9917,8 @@
       }
     },
     "us-ppi-2026-11": {
-      "revision": 11,
-      "updatedAt": "2026-11-13T19:37:53.424Z",
+      "revision": 12,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9926,19 +9926,20 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "available",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：5.7%",
+          "PPI 环比（季调）：-0.1%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       },
       "previous": {
         "status": "available",
         "lines": [
-          "PPI 同比：6.5%",
-          "PPI 环比（季调）：0.3%"
+          "PPI 同比：6.3%",
+          "PPI 环比（季调）：0.1%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国劳工统计局（BLS）",
@@ -9946,8 +9947,8 @@
       }
     },
     "us-ppi-2026-12": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9957,25 +9958,26 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       },
       "previous": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：5.7%",
+          "PPI 环比（季调）：-0.1%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-01": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9985,8 +9987,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -9994,16 +9996,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-02": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10013,8 +10015,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10022,16 +10024,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-03": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10041,8 +10043,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10050,16 +10052,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-04": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10069,8 +10071,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10078,16 +10080,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-05": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10097,8 +10099,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10106,16 +10108,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-06": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10125,8 +10127,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10134,16 +10136,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-07": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10153,8 +10155,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10162,16 +10164,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-08": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10181,8 +10183,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10190,16 +10192,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-09": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10209,8 +10211,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10218,16 +10220,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-10": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10237,8 +10239,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10246,16 +10248,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
       }
     },
     "us-ppi-2027-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T05:54:24.995Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10265,8 +10267,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
@@ -10274,8 +10276,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "PPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS）",
         "sourceUrl": "https://www.bls.gov/ppi/"
