@@ -284,8 +284,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2025-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T234955Z
-SEQUENCE:2026112304
+LAST-MODIFIED:20261216T170842Z
+SEQUENCE:2026112305
 DTSTART;TZID=America/New_York:20260114T083000
 DTEND;TZID=America/New_York:20260114T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -301,8 +301,8 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
   外汇｜美元与主要货币对　↗｜↘\n🏛️ 债券｜美国国
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n✅ 实
- 际值：\n零售销售环比（季调）：+0.7%\n零售销售同比：+2
- .9%\n数据期：2025-11-01\n数据来源：美国人口普查局（Census
+ 际值：\n零售销售环比（季调）：+0.6%\n零售销售同比：+2
+ .8%\n数据期：2025-11-01\n数据来源：美国人口普查局（Census
  ，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🔮
   预测值：\n官方数据源不提供市场一致预期\n\n📌 前值
  ：\n零售销售环比（季调）：0.0%\n零售销售同比：+2.7%\n
@@ -689,8 +689,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2025-12@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T234955Z
-SEQUENCE:2026112304
+LAST-MODIFIED:20261216T170842Z
+SEQUENCE:2026112305
 DTSTART;TZID=America/New_York:20260210T083000
 DTEND;TZID=America/New_York:20260210T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -706,11 +706,11 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
   外汇｜美元与主要货币对　↗｜↘\n🏛️ 债券｜美国国
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n✅ 实
- 际值：\n零售销售环比（季调）：+0.1%\n零售销售同比：+2
+ 际值：\n零售销售环比（季调）：+0.2%\n零售销售同比：+2
  .1%\n数据期：2025-12-01\n数据来源：美国人口普查局（Census
  ，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🔮
   预测值：\n官方数据源不提供市场一致预期\n\n📌 前值
- ：\n零售销售环比（季调）：+0.7%\n零售销售同比：+2.9%\n
+ ：\n零售销售环比（季调）：+0.6%\n零售销售同比：+2.8%\n
  数据期：2025-11-01\n数据来源：美国人口普查局（Census，
  经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛️
   官方来源：\n美国人口普查局（Census）\nhttps://www.census.go
@@ -1192,8 +1192,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2026-01@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T234955Z
-SEQUENCE:2026112304
+LAST-MODIFIED:20261216T170842Z
+SEQUENCE:2026112305
 DTSTART;TZID=America/New_York:20260306T083000
 DTEND;TZID=America/New_York:20260306T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -1213,7 +1213,7 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  .2%\n数据期：2026-01-01\n数据来源：美国人口普查局（Census
  ，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🔮
   预测值：\n官方数据源不提供市场一致预期\n\n📌 前值
- ：\n零售销售环比（季调）：+0.1%\n零售销售同比：+2.1%\n
+ ：\n零售销售环比（季调）：+0.2%\n零售销售同比：+2.1%\n
  数据期：2025-12-01\n数据来源：美国人口普查局（Census，
  经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛️
   官方来源：\n美国人口普查局（Census）\nhttps://www.census.go
@@ -5459,8 +5459,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2026-10@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T234955Z
-SEQUENCE:2026112304
+LAST-MODIFIED:20261216T170842Z
+SEQUENCE:2026112305
 DTSTART;TZID=America/New_York:20261117T083000
 DTEND;TZID=America/New_York:20261117T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -5476,8 +5476,8 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
   外汇｜美元与主要货币对　↗｜↘\n🏛️ 债券｜美国国
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n✅ 实
- 际值：\n零售销售环比（季调）：+0.2%\n零售销售同比：+6
- .8%\n数据期：2026-10-01\n数据来源：美国人口普查局（Census
+ 际值：\n零售销售环比（季调）：+0.3%\n零售销售同比：+6
+ .9%\n数据期：2026-10-01\n数据来源：美国人口普查局（Census
  ，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🔮
   预测值：\n官方数据源不提供市场一致预期\n\n📌 前值
  ：\n零售销售环比（季调）：+0.8%\n零售销售同比：+6.6%\n
@@ -6117,8 +6117,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T234955Z
-SEQUENCE:2026112304
+LAST-MODIFIED:20261216T170842Z
+SEQUENCE:2026112305
 DTSTART;TZID=America/New_York:20261216T083000
 DTEND;TZID=America/New_York:20261216T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -6133,16 +6133,20 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  前景和美联储利率路径的判断。\n\n🎯 市场关注：\n💱
   外汇｜美元与主要货币对　↗｜↘\n🏛️ 债券｜美国国
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
- ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
- 测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：+0.2%\n零售销售同比：+6.8%\n数据
- 期：2026-10-01\n数据来源：美国人口普查局（Census，经 FRED
-  获取）\nhttps://www.census.gov/retail/index.html\n\n🏛️ 官方来
- 源：\n美国人口普查局（Census）\nhttps://www.census.gov/retail/i
- ndex.html\n\n🔗 官方日程：\nhttps://www.census.gov/economic-indicat
- ors/calendar-listview.html\n\n📋 日程状态：\nCensus 官方 2026 日
- 程，已核对至 2026-11-17；2026 年初日期受 2025 年联邦拨款
- 中断影响有所延迟，后续以官方最新公告为准。
+ ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n✅ 实
+ 际值：\n零售销售环比（季调）：0.0%\n零售销售同比：+6.
+ 2%\n数据期：2026-11-01\n数据来源：美国人口普查局（Census
+ ，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🔮
+  预测值：\n官方数据源不提供市场一致预期\n\n📌 前值
+ ：\n零售销售环比（季调）：+0.3%\n零售销售同比：+6.9%\n
+ 数据期：2026-10-01\n数据来源：美国人口普查局（Census，
+ 经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛️
+  官方来源：\n美国人口普查局（Census）\nhttps://www.census.go
+ v/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/econom
+ ic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus 官
+ 方 2026 日程，已核对至 2026-11-17；2026 年初日期受 2025 年
+ 联邦拨款中断影响有所延迟，后续以官方最新公告为准
+ 。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响

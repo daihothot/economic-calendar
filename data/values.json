@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 153,
-  "updatedAt": "2026-12-16T05:54:24.995Z",
+  "revision": 154,
+  "updatedAt": "2026-12-16T17:08:42.617Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1548,8 +1548,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1571,7 +1571,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1599,8 +1599,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,7 +1622,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1650,8 +1650,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,7 +1673,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1701,8 +1701,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,7 +1724,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1752,8 +1752,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,7 +1775,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1803,8 +1803,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,7 +1826,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1854,8 +1854,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,7 +1877,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1905,8 +1905,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,7 +1928,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1956,8 +1956,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 74,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 75,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,7 +1979,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -2510,8 +2510,8 @@
       }
     },
     "eu-hcob-pmi-flash-2026-12": {
-      "revision": 1,
-      "updatedAt": "2026-08-10T19:06:01.520Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2519,9 +2519,9 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "unavailable",
         "lines": [
-          "等待官方公布"
+          "HCOB PMI 属商业许可数据，免费官方来源不提供可再分发的一致预期或完整机器接口"
         ],
         "sourceName": "S&P Global / HCOB",
         "sourceUrl": "https://www.spglobal.com/market-intelligence/en/solutions/products/pmi"
@@ -6291,8 +6291,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6313,7 +6313,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6363,8 +6363,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6385,7 +6385,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6435,8 +6435,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6457,7 +6457,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6507,8 +6507,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6529,7 +6529,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6579,8 +6579,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6601,7 +6601,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6651,8 +6651,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 101,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 102,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6673,7 +6673,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6723,8 +6723,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 30,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 31,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6745,7 +6745,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -10284,8 +10284,8 @@
       }
     },
     "us-retail-sales-2025-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10295,8 +10295,8 @@
       "actual": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.7%",
-          "零售销售同比：+2.9%"
+          "零售销售环比（季调）：+0.6%",
+          "零售销售同比：+2.8%"
         ],
         "asOf": "2025-11-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
@@ -10314,8 +10314,8 @@
       }
     },
     "us-retail-sales-2025-12": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10325,7 +10325,7 @@
       "actual": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.1%",
+          "零售销售环比（季调）：+0.2%",
           "零售销售同比：+2.1%"
         ],
         "asOf": "2025-12-01",
@@ -10335,8 +10335,8 @@
       "previous": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.7%",
-          "零售销售同比：+2.9%"
+          "零售销售环比（季调）：+0.6%",
+          "零售销售同比：+2.8%"
         ],
         "asOf": "2025-11-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
@@ -10344,8 +10344,8 @@
       }
     },
     "us-retail-sales-2026-01": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10365,7 +10365,7 @@
       "previous": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.1%",
+          "零售销售环比（季调）：+0.2%",
           "零售销售同比：+2.1%"
         ],
         "asOf": "2025-12-01",
@@ -10614,8 +10614,8 @@
       }
     },
     "us-retail-sales-2026-10": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10625,8 +10625,8 @@
       "actual": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.2%",
-          "零售销售同比：+6.8%"
+          "零售销售环比（季调）：+0.3%",
+          "零售销售同比：+6.9%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
@@ -10644,8 +10644,8 @@
       }
     },
     "us-retail-sales-2026-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10653,19 +10653,20 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "available",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：0.0%",
+          "零售销售同比：+6.2%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       },
       "previous": {
         "status": "available",
         "lines": [
-          "零售销售环比（季调）：+0.2%",
-          "零售销售同比：+6.8%"
+          "零售销售环比（季调）：+0.3%",
+          "零售销售同比：+6.9%"
         ],
         "asOf": "2026-10-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
@@ -10673,8 +10674,8 @@
       }
     },
     "us-retail-sales-2026-12": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10684,25 +10685,26 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       },
       "previous": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：0.0%",
+          "零售销售同比：+6.2%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-01": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10712,8 +10714,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10721,16 +10723,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-02": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10740,8 +10742,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10749,16 +10751,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-03": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10768,8 +10770,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10777,16 +10779,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-04": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10796,8 +10798,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10805,16 +10807,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-05": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10824,8 +10826,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10833,16 +10835,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-06": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10852,8 +10854,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10861,16 +10863,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-07": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10880,8 +10882,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10889,16 +10891,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-08": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10908,8 +10910,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10917,16 +10919,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-09": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10936,8 +10938,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10945,16 +10947,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-10": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10964,8 +10966,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10973,16 +10975,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-16T17:08:42.617Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10992,8 +10994,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -11001,8 +11003,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
