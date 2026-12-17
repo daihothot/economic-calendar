@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 156,
-  "updatedAt": "2026-12-17T05:46:41.063Z",
+  "revision": 157,
+  "updatedAt": "2026-12-17T21:59:57.473Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1548,8 +1548,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1557,10 +1557,13 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "available",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：2.50%",
+          "主要再融资操作利率：2.65%",
+          "边际贷款机制利率：2.90%"
         ],
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       },
@@ -1599,8 +1602,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,7 +1625,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1650,8 +1653,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,7 +1676,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1701,8 +1704,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,7 +1727,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1752,8 +1755,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,7 +1778,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1803,8 +1806,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,7 +1829,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1854,8 +1857,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,7 +1880,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1905,8 +1908,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,7 +1931,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1956,8 +1959,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 75,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 76,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,7 +1982,7 @@
           "主要再融资操作利率：2.65%",
           "边际贷款机制利率：2.90%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -2844,8 +2847,8 @@
       }
     },
     "eu-hicp-flash-2026-11": {
-      "revision": 6,
-      "updatedAt": "2026-12-02T02:14:14.242Z",
+      "revision": 7,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2853,10 +2856,11 @@
         ]
       },
       "actual": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：3.7%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       },
@@ -2871,8 +2875,8 @@
       }
     },
     "eu-hicp-flash-2026-12": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2882,23 +2886,24 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       },
       "previous": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：3.7%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-01": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2908,7 +2913,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2916,15 +2921,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-02": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2934,7 +2939,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2942,15 +2947,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-03": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2960,7 +2965,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2968,15 +2973,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-04": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2986,7 +2991,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2994,15 +2999,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-05": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3012,7 +3017,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3020,15 +3025,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-06": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3038,7 +3043,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3046,15 +3051,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-07": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3064,7 +3069,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3072,15 +3077,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-08": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3090,7 +3095,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3098,15 +3103,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-09": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3116,7 +3121,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3124,15 +3129,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-10": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3142,7 +3147,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3150,15 +3155,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-11": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3168,7 +3173,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3176,7 +3181,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -6291,8 +6296,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6313,7 +6318,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6363,8 +6368,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6385,7 +6390,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6435,8 +6440,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6457,7 +6462,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6507,8 +6512,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6529,7 +6534,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6579,8 +6584,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6601,7 +6606,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6651,8 +6656,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 102,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 103,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6673,7 +6678,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6723,8 +6728,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 31,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 32,
+      "updatedAt": "2026-12-17T21:59:57.473Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6745,7 +6750,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }

@@ -11486,8 +11486,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261202T021414Z
-SEQUENCE:2026112309
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112310
 DTSTART;TZID=Europe/Brussels:20261201T110000
 DTEND;TZID=Europe/Brussels:20261201T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -11502,14 +11502,16 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  汇｜欧元与主要货币对　↗｜↘\n🏛️ 债券｜德国国债
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
- ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：4.0%\n数据期：2026-10-01\n数据来源
- ：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）
- \nhttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://
- ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n高
- 置信候选日期，当前尚未逐项完成 Eurostat 官方发布日历
- 复核；通常风险为前后一个工作日。
+ ｜↘\n\n✅ 实际值：\nHICP 同比：3.7%\n数据期：2026-11-01\n
+ 数据来源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec
+ .europa.eu/eurostat/web/hicp\n\n🔮 预测值：\n官方数据源不提
+ 供市场一致预期\n\n📌 前值：\nHICP 同比：4.0%\n数据期：2
+ 026-10-01\n数据来源：欧盟统计局（Eurostat，经 FRED 获取）\
+ nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛️ 官方来源：\n欧盟
+ 统计局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🔗
+  官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n
+ 📋 日程状态：\n高置信候选日期，当前尚未逐项完成 Eur
+ ostat 官方发布日历复核；通常风险为前后一个工作日。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -12140,8 +12142,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2026-12-decision@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112378
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112379
 DTSTART;TZID=Europe/Brussels:20261217T141500
 DTEND;TZID=Europe/Brussels:20261217T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -12156,16 +12158,20 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ：\n💱 外汇｜欧元与主要货币对　↗｜↘\n🏛️ 债券｜
  德国国债与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　
  ↗｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
- 预期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操
- 作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-1
- 6\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
- ww.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/ht
- ml/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\n
- https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\n\n🔗
-  官方日程：\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/ind
- ex.en.html\n\n📋 日程状态：\nECB 2026 货币政策会议日程；
- 后续以 ECB 最新会议日历为准。
+ oin　↗｜↘\n\n✅ 实际值：\n存款机制利率：2.50%\n主要再
+ 融资操作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：
+ 2026-12-17\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\n
+ https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest
+ _rates/html/index.en.html\n\n🔮 预测值：\n官方数据源不提供
+ 市场一致预期\n\n📌 前值：\n存款机制利率：2.50%\n主要
+ 再融资操作利率：2.65%\n边际贷款机制利率：2.90%\n数据期
+ ：2026-12-16\n数据来源：欧洲中央银行（ECB，经 FRED 获取
+ ）\nhttps://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_int
+ erest_rates/html/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银
+ 行（ECB）\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e
+ n.html\n\n🔗 官方日程：\nhttps://www.ecb.europa.eu/press/calendars/
+ mgcgc/html/index.en.html\n\n📋 日程状态：\nECB 2026 货币政策会
+ 议日程；后续以 ECB 最新会议日历为准。
 LOCATION:欧洲中央银行（线上发布）
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:央行政策,欧元区,高影响

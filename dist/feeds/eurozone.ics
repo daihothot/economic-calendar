@@ -2033,8 +2033,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261202T021414Z
-SEQUENCE:2026112309
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112310
 DTSTART;TZID=Europe/Brussels:20261201T110000
 DTEND;TZID=Europe/Brussels:20261201T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2049,14 +2049,16 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  汇｜欧元与主要货币对　↗｜↘\n🏛️ 债券｜德国国债
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
- ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：4.0%\n数据期：2026-10-01\n数据来源
- ：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）
- \nhttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://
- ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n高
- 置信候选日期，当前尚未逐项完成 Eurostat 官方发布日历
- 复核；通常风险为前后一个工作日。
+ ｜↘\n\n✅ 实际值：\nHICP 同比：3.7%\n数据期：2026-11-01\n
+ 数据来源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec
+ .europa.eu/eurostat/web/hicp\n\n🔮 预测值：\n官方数据源不提
+ 供市场一致预期\n\n📌 前值：\nHICP 同比：4.0%\n数据期：2
+ 026-10-01\n数据来源：欧盟统计局（Eurostat，经 FRED 获取）\
+ nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛️ 官方来源：\n欧盟
+ 统计局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🔗
+  官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n
+ 📋 日程状态：\n高置信候选日期，当前尚未逐项完成 Eur
+ ostat 官方发布日历复核；通常风险为前后一个工作日。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -2131,8 +2133,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2026-12-decision@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112378
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112379
 DTSTART;TZID=Europe/Brussels:20261217T141500
 DTEND;TZID=Europe/Brussels:20261217T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -2147,16 +2149,20 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ：\n💱 外汇｜欧元与主要货币对　↗｜↘\n🏛️ 债券｜
  德国国债与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　
  ↗｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
- 预期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操
- 作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-1
- 6\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
- ww.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/ht
- ml/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\n
- https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\n\n🔗
-  官方日程：\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/ind
- ex.en.html\n\n📋 日程状态：\nECB 2026 货币政策会议日程；
- 后续以 ECB 最新会议日历为准。
+ oin　↗｜↘\n\n✅ 实际值：\n存款机制利率：2.50%\n主要再
+ 融资操作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：
+ 2026-12-17\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\n
+ https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest
+ _rates/html/index.en.html\n\n🔮 预测值：\n官方数据源不提供
+ 市场一致预期\n\n📌 前值：\n存款机制利率：2.50%\n主要
+ 再融资操作利率：2.65%\n边际贷款机制利率：2.90%\n数据期
+ ：2026-12-16\n数据来源：欧洲中央银行（ECB，经 FRED 获取
+ ）\nhttps://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_int
+ erest_rates/html/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银
+ 行（ECB）\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e
+ n.html\n\n🔗 官方日程：\nhttps://www.ecb.europa.eu/press/calendars/
+ mgcgc/html/index.en.html\n\n📋 日程状态：\nECB 2026 货币政策会
+ 议日程；后续以 ECB 最新会议日历为准。
 LOCATION:欧洲中央银行（线上发布）
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:央行政策,欧元区,高影响
@@ -2227,8 +2233,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270106T110000
 DTEND;TZID=Europe/Brussels:20270106T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2244,15 +2250,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-10-01）\n数据来源：欧盟统计局
- （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
- \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
- a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
- tat/news/release-calendar\n\n📋 日程状态：\n依据欧洲央行统
- 计日历（ECB Statistical calendars）2027 年 HICP 闪值日期整理
- ，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（
- ECB 日历），后续以 Eurostat 官方发布日历为准。
+ n📌 前值：\nHICP 同比：3.7%\n数据期：2026-11-01\n数据来源
+ ：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）
+ \nhttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://
+ ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依
+ 据欧洲央行统计日历（ECB Statistical calendars）2027 年 HICP
+  闪值日期整理，Eurostat 闪值发布时间为 11:00；2027 年 3
+  月为 4 月 1 日（ECB 日历），后续以 Eurostat 官方发布日
+ 历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -2326,8 +2332,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270202T110000
 DTEND;TZID=Europe/Brussels:20270202T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2344,7 +2350,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -2377,8 +2383,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-02-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270204T141500
 DTEND;TZID=Europe/Brussels:20270204T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -2395,7 +2401,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -2473,8 +2479,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270302T110000
 DTEND;TZID=Europe/Brussels:20270302T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2491,7 +2497,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -2524,8 +2530,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-03-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270318T141500
 DTEND;TZID=Europe/Brussels:20270318T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -2542,7 +2548,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -2620,8 +2626,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270401T110000
 DTEND;TZID=Europe/Brussels:20270401T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2638,7 +2644,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -2671,8 +2677,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-04-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270429T141500
 DTEND;TZID=Europe/Brussels:20270429T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -2689,7 +2695,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -2815,8 +2821,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270503T110000
 DTEND;TZID=Europe/Brussels:20270503T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2833,7 +2839,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -2866,8 +2872,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270601T110000
 DTEND;TZID=Europe/Brussels:20270601T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -2884,7 +2890,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -2917,8 +2923,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-06-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270610T141500
 DTEND;TZID=Europe/Brussels:20270610T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -2935,7 +2941,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -3013,8 +3019,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270701T110000
 DTEND;TZID=Europe/Brussels:20270701T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3031,7 +3037,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -3064,8 +3070,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-07-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270722T141500
 DTEND;TZID=Europe/Brussels:20270722T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -3082,7 +3088,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -3208,8 +3214,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270803T110000
 DTEND;TZID=Europe/Brussels:20270803T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3226,7 +3232,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -3259,8 +3265,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20270901T110000
 DTEND;TZID=Europe/Brussels:20270901T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3277,7 +3283,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -3310,8 +3316,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-09-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20270909T141500
 DTEND;TZID=Europe/Brussels:20270909T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -3328,7 +3334,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  ｜↘\n📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
  期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操作
- 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-16\n
+ 利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-17\n
  数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://www.
  ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/
  index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\nhtt
@@ -3406,8 +3412,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20271001T110000
 DTEND;TZID=Europe/Brussels:20271001T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3424,7 +3430,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-10-01）\n数据来源：欧盟统计局（Euro
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
  stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
  ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
  urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
@@ -3457,8 +3463,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-10-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20271028T141500
 DTEND;TZID=Europe/Brussels:20271028T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -3476,7 +3482,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
  预期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操
  作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-1
- 6\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
+ 7\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
  ww.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/ht
  ml/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\n
  https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\n\n🔗
@@ -3601,8 +3607,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20271104T110000
 DTEND;TZID=Europe/Brussels:20271104T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3619,7 +3625,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
  n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-10-01）\n数据来源：欧盟统计局
+ 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
  （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
  \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
  a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
@@ -3652,8 +3658,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112503
 DTSTART;TZID=Europe/Brussels:20271201T110000
 DTEND;TZID=Europe/Brussels:20271201T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3670,7 +3676,7 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
  n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-10-01）\n数据来源：欧盟统计局
+ 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
  （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
  \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
  a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
@@ -3703,8 +3709,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2027-12-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112576
+LAST-MODIFIED:20261217T215957Z
+SEQUENCE:2026112577
 DTSTART;TZID=Europe/Brussels:20271216T141500
 DTEND;TZID=Europe/Brussels:20271216T144500
 SUMMARY:🇪🇺 欧洲央行（ECB）货币政策决定（⭐⭐⭐ 高影
@@ -3722,7 +3728,7 @@ DESCRIPTION:🇪🇺 欧洲央行（ECB）货币政策决定\n⭐⭐⭐ 高
  oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
  预期\n\n📌 前值：\n存款机制利率：2.50%\n主要再融资操
  作利率：2.65%\n边际贷款机制利率：2.90%\n数据期：2026-12-1
- 6\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
+ 7\n数据来源：欧洲中央银行（ECB，经 FRED 获取）\nhttps://w
  ww.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/ht
  ml/index.en.html\n\n🏛️ 官方来源：\n欧洲中央银行（ECB）\n
  https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\n\n🔗
