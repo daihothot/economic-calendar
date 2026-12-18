@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-11-25",
-  "sourceSha256": "d400fe537a087a7a0b38c6c26ef95bcb9ea95d6e90cf0f659cf8511c9c7c2229",
+  "sourceSha256": "62840aa44942b7766b4a30e0821da8ab0dc0a49caf3d6aef72f3d836238f8db8",
   "sourceFiles": [
     "events-2026.json",
     "events-2027.json",
@@ -17,19 +17,19 @@
       "fileName": "economic-calendar-pro.ics",
       "name": "全球高影响财经日历 Pro",
       "eventCount": 397,
-      "sha256": "5dd118845fe254263971de5d24f2e88c993c67cee886a5f1de05280257dbdced"
+      "sha256": "f289db7eee0ca700206d42e7fad5aa7f0cf6470b74ef9e22a3bc06e10c495680"
     },
     {
       "fileName": "feeds/us.ics",
       "name": "美国高影响财经日历 Pro",
       "eventCount": 218,
-      "sha256": "84cb86fa5c1ffc7d7f626185bf9f74d6e220472f1988d331626170a10ea484c1"
+      "sha256": "b73a3b8a83f6b40fe0e3b99c76c5e6202b0202a515ab45c915c7c3d995ef33b8"
     },
     {
       "fileName": "feeds/eurozone.ics",
       "name": "欧元区高影响财经日历 Pro",
       "eventCount": 76,
-      "sha256": "14026d58dc5169875b5e3ff89bb9d042d3448bcb0b2b2e0399134e428cd7b0fa"
+      "sha256": "636b0d157722e22ae64ef0fb359178e3730dfa245a2be76da19f90420de31af2"
     },
     {
       "fileName": "feeds/japan.ics",
@@ -47,7 +47,7 @@
       "fileName": "feeds/central-bank.ics",
       "name": "央行政策事件 Pro",
       "eventCount": 124,
-      "sha256": "1b194ed09c016b39c13056f1e5cf21ba727570577c1cc2bfc460aecda45234c3"
+      "sha256": "48a2d2b056a343b59cfd753e636d2a5417b631b1dfeb3c3c2c21c77567b0a398"
     },
     {
       "fileName": "feeds/inflation.ics",
