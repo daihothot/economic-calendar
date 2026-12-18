@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 157,
-  "updatedAt": "2026-12-17T21:59:57.473Z",
+  "revision": 158,
+  "updatedAt": "2026-12-18T05:14:21.578Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -4308,8 +4308,8 @@
       }
     },
     "jp-cpi-2026-11": {
-      "revision": 21,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 22,
+      "updatedAt": "2026-12-18T05:14:21.578Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4317,7 +4317,7 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "unavailable",
         "lines": [
           "全国 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
           "核心 CPI 同比（除生鲜食品）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
