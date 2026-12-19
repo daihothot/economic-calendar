@@ -3809,8 +3809,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112310
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112311
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -3858,8 +3858,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270106T110000
 DTEND;TZID=Europe/Brussels:20270106T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3909,8 +3909,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4058,8 +4058,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -4074,17 +4074,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -4110,8 +4108,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270202T110000
 DTEND;TZID=Europe/Brussels:20270202T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4127,15 +4125,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4161,8 +4158,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4182,13 +4179,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -4316,8 +4313,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -4332,17 +4329,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -4368,8 +4363,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270302T110000
 DTEND;TZID=Europe/Brussels:20270302T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4385,15 +4380,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4419,8 +4413,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4440,13 +4434,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -4574,8 +4568,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -4590,17 +4584,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -4626,8 +4618,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270401T110000
 DTEND;TZID=Europe/Brussels:20270401T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4643,15 +4635,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4677,8 +4668,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270413T083000
 DTEND;TZID=America/New_York:20270413T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4698,13 +4689,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -4778,8 +4769,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -4794,17 +4785,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -4830,8 +4819,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270503T110000
 DTEND;TZID=Europe/Brussels:20270503T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4847,15 +4836,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4881,8 +4869,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270512T083000
 DTEND;TZID=America/New_York:20270512T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4902,13 +4890,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -4982,8 +4970,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -4998,17 +4986,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -5034,8 +5020,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270601T110000
 DTEND;TZID=Europe/Brussels:20270601T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5051,15 +5037,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5085,8 +5070,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5106,13 +5091,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -5186,8 +5171,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -5202,17 +5187,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -5238,8 +5221,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270701T110000
 DTEND;TZID=Europe/Brussels:20270701T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5255,15 +5238,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5289,8 +5271,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270714T083000
 DTEND;TZID=America/New_York:20270714T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5310,13 +5292,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -5390,8 +5372,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -5406,17 +5388,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -5442,8 +5422,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270803T110000
 DTEND;TZID=Europe/Brussels:20270803T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5459,15 +5439,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5542,8 +5521,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270811T083000
 DTEND;TZID=America/New_York:20270811T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5563,13 +5542,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -5594,8 +5573,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -5610,17 +5589,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -5646,8 +5623,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20270901T110000
 DTEND;TZID=Europe/Brussels:20270901T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5663,15 +5640,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5746,8 +5722,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20270914T083000
 DTEND;TZID=America/New_York:20270914T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5767,13 +5743,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -5798,8 +5774,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -5814,17 +5790,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -5850,8 +5824,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20271001T110000
 DTEND;TZID=Europe/Brussels:20271001T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5867,15 +5841,14 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
- stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
- ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
- urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
- ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
- 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
- tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
- 历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
+ 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
+ eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
+ /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
+ .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
+ 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
+ 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
+  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5901,8 +5874,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5922,13 +5895,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -6002,8 +5975,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -6018,17 +5991,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -6054,8 +6025,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20271104T110000
 DTEND;TZID=Europe/Brussels:20271104T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -6071,15 +6042,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
- （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
- \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
- a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
- tat/news/release-calendar\n\n📋 日程状态：\n依据欧洲央行统
- 计日历（ECB Statistical calendars）2027 年 HICP 闪值日期整理
- ，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（
- ECB 日历），后续以 Eurostat 官方发布日历为准。
+ n📌 前值：\nHICP 同比：本次自动获取失败\n数据来源：
+ 欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/euro
+ stat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nh
+ ttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.
+ europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据
+ 欧洲央行统计日历（ECB Statistical calendars）2027 年 HICP 闪
+ 值日期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为
+  4 月 1 日（ECB 日历），后续以 Eurostat 官方发布日历为准
+ 。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -6105,8 +6076,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6126,13 +6097,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -6206,8 +6177,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -6222,17 +6193,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -6258,8 +6227,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261217T215957Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=Europe/Brussels:20271201T110000
 DTEND;TZID=Europe/Brussels:20271201T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -6275,15 +6244,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
- （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
- \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
- a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
- tat/news/release-calendar\n\n📋 日程状态：\n依据欧洲央行统
- 计日历（ECB Statistical calendars）2027 年 HICP 闪值日期整理
- ，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（
- ECB 日历），后续以 Eurostat 官方发布日历为准。
+ n📌 前值：\nHICP 同比：本次自动获取失败\n数据来源：
+ 欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/euro
+ stat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nh
+ ttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.
+ europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据
+ 欧洲央行统计日历（ECB Statistical calendars）2027 年 HICP 闪
+ 值日期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为
+  4 月 1 日（ECB 日历），后续以 Eurostat 官方发布日历为准
+ 。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -6309,8 +6278,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261210T142423Z
-SEQUENCE:2026112503
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112504
 DTSTART;TZID=America/New_York:20271210T083000
 DTEND;TZID=America/New_York:20271210T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6330,13 +6299,13 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
  源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
  核心 CPI 同比：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-11-01）
- \n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nhttps:/
- /www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工统计局（BLS
- ）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttps://www.bls.gov
- /schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 最新数据期 2026-11-01）\n核心 CPI 环比（季调）：本次自
+ 动获取失败\n数据来源：美国劳工统计局（BLS，经 FRED 获
+ 取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：\n美国劳工
+ 统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方日程：\nhttp
+ s://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -6410,8 +6379,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261216T055424Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261219T115733Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -6426,17 +6395,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  ↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
- 致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
- n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
- tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
- /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
- 日程整理；日期仍应以 BEA 最新日程为准。
+ 致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响

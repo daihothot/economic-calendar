@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 160,
-  "updatedAt": "2026-12-19T05:03:41.083Z",
+  "revision": 161,
+  "updatedAt": "2026-12-19T11:57:33.253Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1602,8 +1602,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1613,7 +1613,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1653,8 +1655,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1664,7 +1666,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1704,8 +1708,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1715,7 +1719,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1755,8 +1761,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1766,7 +1772,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1806,8 +1814,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1817,7 +1825,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1857,8 +1867,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1868,7 +1878,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1908,8 +1920,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1919,7 +1931,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -1959,8 +1973,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 77,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 78,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1970,7 +1984,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "存款机制利率：本次自动获取失败",
+          "主要再融资操作利率：本次自动获取失败",
+          "边际贷款机制利率：本次自动获取失败"
         ],
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
@@ -2122,8 +2138,8 @@
       }
     },
     "eu-gdp-flash-2026-q4": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2133,7 +2149,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
@@ -2149,8 +2165,8 @@
       }
     },
     "eu-gdp-flash-2027-q1": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2160,7 +2176,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
@@ -2168,15 +2184,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
       }
     },
     "eu-gdp-flash-2027-q2": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2186,7 +2202,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
@@ -2194,15 +2210,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
       }
     },
     "eu-gdp-flash-2027-q3": {
-      "revision": 1,
-      "updatedAt": "2026-11-25T08:26:13.848Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2212,7 +2228,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
@@ -2220,7 +2236,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/national-accounts"
@@ -2875,8 +2891,8 @@
       }
     },
     "eu-hicp-flash-2026-12": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2886,7 +2902,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2902,8 +2918,8 @@
       }
     },
     "eu-hicp-flash-2027-01": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2913,7 +2929,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2921,15 +2937,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-02": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2939,7 +2955,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2947,15 +2963,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-03": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2965,7 +2981,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2973,15 +2989,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-04": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -2991,7 +3007,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -2999,15 +3015,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-05": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3017,7 +3033,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3025,15 +3041,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-06": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3043,7 +3059,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3051,15 +3067,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-07": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3069,7 +3085,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3077,15 +3093,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-08": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3095,7 +3111,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3103,15 +3119,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-09": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3121,7 +3137,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3129,15 +3145,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-10": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3147,7 +3163,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3155,15 +3171,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
       }
     },
     "eu-hicp-flash-2027-11": {
-      "revision": 2,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3173,7 +3189,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -3181,7 +3197,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "HICP 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "HICP 同比：本次自动获取失败"
         ],
         "sourceName": "欧盟统计局（Eurostat，经 FRED 获取）",
         "sourceUrl": "https://ec.europa.eu/eurostat/web/hicp"
@@ -5253,8 +5269,8 @@
       }
     },
     "us-cpi-2026-12": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5267,7 +5283,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5286,8 +5302,8 @@
       }
     },
     "us-cpi-2027-01": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5300,7 +5316,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5311,15 +5327,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-02": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5332,7 +5348,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5343,15 +5359,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-03": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5364,7 +5380,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5375,15 +5391,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-04": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5396,7 +5412,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5407,15 +5423,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-05": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5428,7 +5444,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5439,15 +5455,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-06": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5460,7 +5476,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5471,15 +5487,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-07": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5492,7 +5508,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5503,15 +5519,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-08": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5524,7 +5540,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5535,15 +5551,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-09": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5556,7 +5572,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5567,15 +5583,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-10": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5588,7 +5604,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5599,15 +5615,15 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
       }
     },
     "us-cpi-2027-11": {
-      "revision": 2,
-      "updatedAt": "2026-12-10T14:24:23.463Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -5620,7 +5636,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -5631,7 +5647,7 @@
           "CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
           "核心 CPI 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "核心 CPI 环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "核心 CPI 环比（季调）：本次自动获取失败"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
         "sourceUrl": "https://www.bls.gov/cpi/"
@@ -6296,8 +6312,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6307,7 +6323,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6368,8 +6385,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6379,7 +6396,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6440,8 +6458,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6451,7 +6469,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6512,8 +6531,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6523,7 +6542,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6584,8 +6604,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6595,7 +6615,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6656,8 +6677,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 104,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 105,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6667,7 +6688,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -6728,8 +6750,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 33,
-      "updatedAt": "2026-12-18T21:55:07.004Z",
+      "revision": 34,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6739,7 +6761,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "联邦基金目标区间下限：本次自动获取失败",
+          "联邦基金目标区间上限：本次自动获取失败"
         ],
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
@@ -7108,8 +7131,8 @@
       }
     },
     "us-gdp-2026-q3-third": {
-      "revision": 4,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7119,7 +7142,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "等待官方公布"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7135,8 +7158,8 @@
       }
     },
     "us-gdp-2026-q4-advance": {
-      "revision": 3,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 4,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7146,7 +7169,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7162,8 +7185,8 @@
       }
     },
     "us-gdp-2026-q4-second": {
-      "revision": 3,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 4,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7173,7 +7196,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7189,8 +7212,8 @@
       }
     },
     "us-gdp-2026-q4-third": {
-      "revision": 3,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 4,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7200,7 +7223,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7216,8 +7239,8 @@
       }
     },
     "us-gdp-2027-q1-advance": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7227,7 +7250,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7235,15 +7258,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q1-second": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7253,7 +7276,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7261,15 +7284,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q1-third": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7279,7 +7302,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7287,15 +7310,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-advance": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7305,7 +7328,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7313,15 +7336,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-second": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7331,7 +7354,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7339,15 +7362,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-third": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7357,7 +7380,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7365,15 +7388,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-advance": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7383,7 +7406,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7391,15 +7414,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-second": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7409,7 +7432,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7417,15 +7440,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-third": {
-      "revision": 2,
-      "updatedAt": "2026-12-19T05:03:41.083Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7435,7 +7458,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7443,7 +7466,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -9171,8 +9194,8 @@
       }
     },
     "us-pce-2026-11": {
-      "revision": 7,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 8,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9182,9 +9205,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9202,8 +9225,8 @@
       }
     },
     "us-pce-2026-12": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9213,9 +9236,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9223,17 +9246,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-01": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9243,9 +9266,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9253,17 +9276,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-02": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9273,9 +9296,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9283,17 +9306,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-03": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9303,9 +9326,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9313,17 +9336,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-04": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9333,9 +9356,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9343,17 +9366,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-05": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9363,9 +9386,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9373,17 +9396,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-06": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9393,9 +9416,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9403,17 +9426,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-07": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9423,9 +9446,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9433,17 +9456,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-08": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9453,9 +9476,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9463,17 +9486,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-09": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9483,9 +9506,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9493,17 +9516,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-10": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9513,9 +9536,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9523,17 +9546,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-11": {
-      "revision": 4,
-      "updatedAt": "2026-12-16T05:54:24.995Z",
+      "revision": 5,
+      "updatedAt": "2026-12-19T11:57:33.253Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9543,9 +9566,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9553,9 +9576,9 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：本次自动获取失败",
+          "核心 PCE 同比：本次自动获取失败",
+          "核心 PCE 环比：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-11-25",
-  "sourceSha256": "44e936876c4e9aa8aa72e9f0f98713e1b8eaae55e3fd33aa54158a415a928aa0",
+  "sourceSha256": "7a341770a0ffced29400d06d7baf2ed1da9bf00350fbc27bbb8dda98a049f441",
   "sourceFiles": [
     "events-2026.json",
     "events-2027.json",
@@ -17,19 +17,19 @@
       "fileName": "economic-calendar-pro.ics",
       "name": "全球高影响财经日历 Pro",
       "eventCount": 397,
-      "sha256": "1b22e9af48d29602088ce7544e90a9a96b951e88fe9ef80a60a140fcef20c45a"
+      "sha256": "dd75b329c9705e8fdf9ad502d33dd491485ef26546d1efb1db0cf082b1877e2b"
     },
     {
       "fileName": "feeds/us.ics",
       "name": "美国高影响财经日历 Pro",
       "eventCount": 218,
-      "sha256": "d1274c3568f0463c2a5d60efac5adf33e4c0577e91a6d553eba1846e8aa6cae5"
+      "sha256": "9341d335e18f85e813a3ba1d241461a6986c316c1e79935b257c9742d526d366"
     },
     {
       "fileName": "feeds/eurozone.ics",
       "name": "欧元区高影响财经日历 Pro",
       "eventCount": 76,
-      "sha256": "636b0d157722e22ae64ef0fb359178e3730dfa245a2be76da19f90420de31af2"
+      "sha256": "e929f19a9720027391f0cd1e4e75ac212e7802e8c56bbadf7926ecc8bb9854ce"
     },
     {
       "fileName": "feeds/japan.ics",
@@ -47,19 +47,19 @@
       "fileName": "feeds/central-bank.ics",
       "name": "央行政策事件 Pro",
       "eventCount": 124,
-      "sha256": "b0d051e5d2977371096e592c773e4ae9d9cbc9bf1954721e7a685f0ce01dad33"
+      "sha256": "91028350a48ce6a565e97dd198b8da10fd97609fc7302445e7389f22aac33a71"
     },
     {
       "fileName": "feeds/inflation.ics",
       "name": "通胀事件 Pro",
       "eventCount": 124,
-      "sha256": "b7af1363c8ec66a5d7b74f0fec93031a8e280d7618bca6a2bc59edafb95851c6"
+      "sha256": "326d5e67554ec96cc7ca64939e9faf949c42ba6973d293873cfabdf15c5826aa"
     },
     {
       "fileName": "feeds/growth.ics",
       "name": "经济增长事件 Pro",
       "eventCount": 72,
-      "sha256": "e2e3a506b198c7a113e3690d40221a6cc3f65ef6c569faa308c1044529a7b5dc"
+      "sha256": "72ab27d7097877f063f79fd56a355605d897285bb0735d8c17dfc6a95e0117b6"
     },
     {
       "fileName": "feeds/employment.ics",
@@ -77,13 +77,13 @@
       "fileName": "2026_中文财经日历_全球高影响_Pro.ics",
       "name": "2026 中文财经日历（全球高影响 Pro）",
       "eventCount": 249,
-      "sha256": "7ed3b51d8a0fd03984e3fe32e939ca4371f2409f226fb2b72df01fa0f8ed9fdb"
+      "sha256": "35bebcce36486f6b34971f1b27f8e734c64515cd0155548f17257776f295fc2e"
     },
     {
       "fileName": "2026_中文财经日历_US_高影响_Pro.ics",
       "name": "2026 中文财经日历（美国高影响 Pro）",
       "eventCount": 125,
-      "sha256": "eec09820888ff32c25b8be8ab32e5ea9f868805197f0552f1d482db3872bd247"
+      "sha256": "4e51d6c7b1564196fa1dba91a87aedcd60b71af41e994d42db77c738e90ef01e"
     }
   ]
 }
