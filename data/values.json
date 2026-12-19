@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 159,
-  "updatedAt": "2026-12-18T21:55:07.004Z",
+  "revision": 160,
+  "updatedAt": "2026-12-19T05:03:41.083Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -3524,8 +3524,8 @@
       }
     },
     "jp-boj-2026-12-decision": {
-      "revision": 1,
-      "updatedAt": "2026-08-10T19:06:01.520Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -3533,9 +3533,9 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "unavailable",
         "lines": [
-          "等待官方公布"
+          "日本央行决议可能同时涉及利率、购债和政策指引，暂无可审计的单一数值映射"
         ],
         "sourceName": "日本银行（BOJ）",
         "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
@@ -7108,8 +7108,8 @@
       }
     },
     "us-gdp-2026-q3-third": {
-      "revision": 3,
-      "updatedAt": "2026-11-01T17:44:06.838Z",
+      "revision": 4,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7119,7 +7119,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "等待官方公布"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7135,8 +7135,8 @@
       }
     },
     "us-gdp-2026-q4-advance": {
-      "revision": 2,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7146,7 +7146,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7162,8 +7162,8 @@
       }
     },
     "us-gdp-2026-q4-second": {
-      "revision": 2,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7173,7 +7173,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7189,8 +7189,8 @@
       }
     },
     "us-gdp-2026-q4-third": {
-      "revision": 2,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7200,7 +7200,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7216,8 +7216,8 @@
       }
     },
     "us-gdp-2027-q1-advance": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7227,7 +7227,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7235,15 +7235,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q1-second": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7253,7 +7253,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7261,15 +7261,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q1-third": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7279,7 +7279,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7287,15 +7287,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-advance": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7305,7 +7305,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7313,15 +7313,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-second": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7331,7 +7331,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7339,15 +7339,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q2-third": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7357,7 +7357,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7365,15 +7365,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-advance": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7383,7 +7383,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7391,15 +7391,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-second": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7409,7 +7409,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7417,15 +7417,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       }
     },
     "us-gdp-2027-q3-third": {
-      "revision": 1,
-      "updatedAt": "2026-11-23T23:49:55.685Z",
+      "revision": 2,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7435,7 +7435,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -7443,7 +7443,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-07-01）"
+          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
@@ -8458,8 +8458,8 @@
       }
     },
     "us-nfp-2026-12": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8469,8 +8469,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8489,8 +8489,8 @@
       }
     },
     "us-nfp-2027-01": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8500,8 +8500,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8510,8 +8510,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8519,8 +8519,8 @@
       }
     },
     "us-nfp-2027-02": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8530,8 +8530,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8540,8 +8540,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8549,8 +8549,8 @@
       }
     },
     "us-nfp-2027-03": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8560,8 +8560,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8570,8 +8570,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8579,8 +8579,8 @@
       }
     },
     "us-nfp-2027-04": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8590,8 +8590,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8600,8 +8600,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8609,8 +8609,8 @@
       }
     },
     "us-nfp-2027-05": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8620,8 +8620,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8630,8 +8630,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8639,8 +8639,8 @@
       }
     },
     "us-nfp-2027-06": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8650,8 +8650,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8660,8 +8660,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8669,8 +8669,8 @@
       }
     },
     "us-nfp-2027-07": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8680,8 +8680,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8690,8 +8690,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8699,8 +8699,8 @@
       }
     },
     "us-nfp-2027-08": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8710,8 +8710,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8720,8 +8720,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8729,8 +8729,8 @@
       }
     },
     "us-nfp-2027-09": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8740,8 +8740,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8750,8 +8750,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8759,8 +8759,8 @@
       }
     },
     "us-nfp-2027-10": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8770,8 +8770,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8780,8 +8780,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8789,8 +8789,8 @@
       }
     },
     "us-nfp-2027-11": {
-      "revision": 2,
-      "updatedAt": "2026-12-04T20:45:26.450Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -8800,8 +8800,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -8810,8 +8810,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "非农就业变动：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "失业率：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "非农就业变动：本次自动获取失败",
+          "失业率：本次自动获取失败",
           "平均时薪同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国劳工统计局（BLS，经 FRED 获取）",
@@ -10679,8 +10679,8 @@
       }
     },
     "us-retail-sales-2026-12": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10690,8 +10690,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10708,8 +10708,8 @@
       }
     },
     "us-retail-sales-2027-01": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10719,8 +10719,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10728,16 +10728,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-02": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10747,8 +10747,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10756,16 +10756,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-03": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10775,8 +10775,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10784,16 +10784,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-04": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10803,8 +10803,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10812,16 +10812,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-05": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10831,8 +10831,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10840,16 +10840,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-06": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10859,8 +10859,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10868,16 +10868,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-07": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10887,8 +10887,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10896,16 +10896,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-08": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10915,8 +10915,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10924,16 +10924,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-09": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10943,8 +10943,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10952,16 +10952,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-10": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10971,8 +10971,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -10980,16 +10980,16 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
       }
     },
     "us-retail-sales-2027-11": {
-      "revision": 2,
-      "updatedAt": "2026-12-16T17:08:42.617Z",
+      "revision": 3,
+      "updatedAt": "2026-12-19T05:03:41.083Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -10999,8 +10999,8 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
@@ -11008,8 +11008,8 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "零售销售环比（季调）：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
-          "零售销售同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
+          "零售销售环比（季调）：本次自动获取失败",
+          "零售销售同比：本次自动获取失败"
         ],
         "sourceName": "美国人口普查局（Census，经 FRED 获取）",
         "sourceUrl": "https://www.census.gov/retail/index.html"
