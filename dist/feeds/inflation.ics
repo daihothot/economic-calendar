@@ -1168,8 +1168,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-03@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260410T093000
 DTEND;TZID=Asia/Shanghai:20260410T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -1425,8 +1425,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-04@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260511T093000
 DTEND;TZID=Asia/Shanghai:20260511T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -1442,16 +1442,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -1788,8 +1786,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-05@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260610T093000
 DTEND;TZID=Asia/Shanghai:20260610T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -1805,16 +1803,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -2047,8 +2043,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-06@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260709T093000
 DTEND;TZID=Asia/Shanghai:20260709T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -2064,16 +2060,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -2358,8 +2352,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-07@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260809T093000
 DTEND;TZID=Asia/Shanghai:20260809T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -2375,16 +2369,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -2669,8 +2661,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-08@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112332
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112333
 DTSTART;TZID=Asia/Shanghai:20260909T093000
 DTEND;TZID=Asia/Shanghai:20260909T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -2686,16 +2678,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -3032,8 +3022,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-09@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20261014T093000
 DTEND;TZID=Asia/Shanghai:20261014T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -3049,16 +3039,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -3291,8 +3279,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-10@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20261109T093000
 DTEND;TZID=Asia/Shanghai:20261109T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -3308,16 +3296,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -3604,8 +3590,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261217T054641Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20261209T093000
 DTEND;TZID=Asia/Shanghai:20261209T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -3621,16 +3607,14 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
- 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
- 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
- 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
- .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
- 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
- 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
- html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
- 发布日程表中的初步计划；官方明确提示日期可能调整
- 。
+ n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
+ 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
+ nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
+ 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
+ ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
+ zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
+  2026 年主要统计信息发布日程表中的初步计划；官方明
+ 确提示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -3759,8 +3743,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261218T051421Z
-SEQUENCE:2026112325
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112326
 DTSTART;TZID=Asia/Tokyo:20261218T083000
 DTEND;TZID=Asia/Tokyo:20261218T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -3858,8 +3842,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270106T110000
 DTEND;TZID=Europe/Brussels:20270106T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -3909,8 +3893,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4004,8 +3988,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261204T204526Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112507
 DTSTART;TZID=Asia/Tokyo:20270122T083000
 DTEND;TZID=Asia/Tokyo:20270122T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4021,18 +4005,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
+ 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
+ 食品及能源）：本次自动获取失败\n数据来源：日本总务
+ 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
+ /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
+ reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
+ 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
+ 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
+ 官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -4109,8 +4091,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270202T110000
 DTEND;TZID=Europe/Brussels:20270202T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4126,14 +4108,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4159,8 +4142,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4176,9 +4159,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -4259,8 +4242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261204T204526Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112507
 DTSTART;TZID=Asia/Tokyo:20270219T083000
 DTEND;TZID=Asia/Tokyo:20270219T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4276,18 +4259,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
+ 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
+ 食品及能源）：本次自动获取失败\n数据来源：日本总务
+ 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
+ /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
+ reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
+ 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
+ 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
+ 官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -4364,8 +4345,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270302T110000
 DTEND;TZID=Europe/Brussels:20270302T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4381,14 +4362,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4414,8 +4396,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4431,9 +4413,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -4514,8 +4496,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261204T204526Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112507
 DTSTART;TZID=Asia/Tokyo:20270319T083000
 DTEND;TZID=Asia/Tokyo:20270319T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -4531,18 +4513,16 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
- -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
- \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
- //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
- 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
- glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
- ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
- PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
-  日），余下月份待官方滚动公布后补入。
+ 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
+ 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
+ 食品及能源）：本次自动获取失败\n数据来源：日本总务
+ 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
+ /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
+ reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
+ 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
+ 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
+ 官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -4619,8 +4599,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270401T110000
 DTEND;TZID=Europe/Brussels:20270401T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4636,14 +4616,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4669,8 +4650,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270413T083000
 DTEND;TZID=America/New_York:20270413T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4686,9 +4667,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -4820,8 +4801,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270503T110000
 DTEND;TZID=Europe/Brussels:20270503T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -4837,14 +4818,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -4870,8 +4852,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270512T083000
 DTEND;TZID=America/New_York:20270512T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -4887,9 +4869,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -5021,8 +5003,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270601T110000
 DTEND;TZID=Europe/Brussels:20270601T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5038,14 +5020,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5071,8 +5054,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5088,9 +5071,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -5222,8 +5205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270701T110000
 DTEND;TZID=Europe/Brussels:20270701T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5239,14 +5222,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5272,8 +5256,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270714T083000
 DTEND;TZID=America/New_York:20270714T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5289,9 +5273,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -5423,8 +5407,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270803T110000
 DTEND;TZID=Europe/Brussels:20270803T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5440,14 +5424,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5522,8 +5507,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270811T083000
 DTEND;TZID=America/New_York:20270811T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5539,9 +5524,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -5624,8 +5609,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270901T110000
 DTEND;TZID=Europe/Brussels:20270901T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5641,14 +5626,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5723,8 +5709,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270914T083000
 DTEND;TZID=America/New_York:20270914T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5740,9 +5726,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -5825,8 +5811,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20271001T110000
 DTEND;TZID=Europe/Brussels:20271001T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -5842,14 +5828,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nHICP 同比：本次自动获取失败\n数据来源：欧盟
- 统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/w
- eb/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps:/
- /ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa
- .eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据欧洲
- 央行统计日历（ECB Statistical calendars）2027 年 HICP 闪值日
- 期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月
-  1 日（ECB 日历），后续以 Eurostat 官方发布日历为准。
+  前值：\nHICP 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\n数据来源：欧盟统计局（Euro
+ stat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n\n🏛
+ ️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europa.eu/e
+ urostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/eurostat/ne
+ ws/release-calendar\n\n📋 日程状态：\n依据欧洲央行统计日
+ 历（ECB Statistical calendars）2027 年 HICP 闪值日期整理，Euros
+ tat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（ECB 日
+ 历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -5875,8 +5862,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -5892,9 +5879,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -6026,8 +6013,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20271104T110000
 DTEND;TZID=Europe/Brussels:20271104T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -6043,15 +6030,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：本次自动获取失败\n数据来源：
- 欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/euro
- stat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nh
- ttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.
- europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据
- 欧洲央行统计日历（ECB Statistical calendars）2027 年 HICP 闪
- 值日期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为
-  4 月 1 日（ECB 日历），后续以 Eurostat 官方发布日历为准
- 。
+ n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
+ （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
+ \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
+ a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
+ tat/news/release-calendar\n\n📋 日程状态：\n依据欧洲央行统
+ 计日历（ECB Statistical calendars）2027 年 HICP 闪值日期整理
+ ，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（
+ ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -6077,8 +6064,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6094,9 +6081,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
@@ -6228,8 +6215,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-flash-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T115733Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20271201T110000
 DTEND;TZID=Europe/Brussels:20271201T113000
 SUMMARY:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）（
@@ -6245,15 +6232,15 @@ DESCRIPTION:🇪🇺 欧元区 HICP 初值（调和消费者物价指数）
  与欧元区收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜欧洲股市　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nHICP 同比：本次自动获取失败\n数据来源：
- 欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/euro
- stat/web/hicp\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nh
- ttps://ec.europa.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.
- europa.eu/eurostat/news/release-calendar\n\n📋 日程状态：\n依据
- 欧洲央行统计日历（ECB Statistical calendars）2027 年 HICP 闪
- 值日期整理，Eurostat 闪值发布时间为 11:00；2027 年 3 月为
-  4 月 1 日（ECB 日历），后续以 Eurostat 官方发布日历为准
- 。
+ n📌 前值：\nHICP 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-11-01）\n数据来源：欧盟统计局
+ （Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/hicp\n
+ \n🏛️ 官方来源：\n欧盟统计局（Eurostat）\nhttps://ec.europ
+ a.eu/eurostat/web/hicp\n\n🔗 官方日程：\nhttps://ec.europa.eu/euros
+ tat/news/release-calendar\n\n📋 日程状态：\n依据欧洲央行统
+ 计日历（ECB Statistical calendars）2027 年 HICP 闪值日期整理
+ ，Eurostat 闪值发布时间为 11:00；2027 年 3 月为 4 月 1 日（
+ ECB 日历），后续以 Eurostat 官方发布日历为准。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/hicp
 CATEGORIES:通胀,欧元区,高影响
@@ -6279,8 +6266,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T120547Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271210T083000
 DTEND;TZID=America/New_York:20271210T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6296,9 +6283,9 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
- 源端最新数据期 2026-11-01）\nCPI 环比（季调）：本次自动
- 获取失败\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
+  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
+ ：免费数据源尚未提供本统计期数值（源端最新数据期 2
+ 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
  比（季调）：免费数据源尚未提供本统计期数值（源端
  最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
  ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
