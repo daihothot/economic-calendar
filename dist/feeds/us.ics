@@ -6222,8 +6222,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112314
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112315
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -6315,8 +6315,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -6361,8 +6361,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6650,8 +6650,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -6668,14 +6668,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -6701,8 +6702,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -6718,13 +6719,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -6748,8 +6749,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -6766,15 +6767,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -6993,8 +6993,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -7011,14 +7011,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -7044,8 +7045,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270305T083000
 DTEND;TZID=America/New_York:20270305T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -7061,13 +7062,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -7091,8 +7092,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -7109,15 +7110,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -7386,8 +7386,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -7404,14 +7404,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -7437,8 +7438,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270402T083000
 DTEND;TZID=America/New_York:20270402T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -7454,13 +7455,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -7529,8 +7530,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270413T083000
 DTEND;TZID=America/New_York:20270413T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -7547,15 +7548,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -7824,8 +7824,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -7842,14 +7842,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -7875,8 +7876,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270507T083000
 DTEND;TZID=America/New_York:20270507T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -7892,13 +7893,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -7922,8 +7923,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270512T083000
 DTEND;TZID=America/New_York:20270512T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -7940,15 +7941,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -8167,8 +8167,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -8185,14 +8185,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -8218,8 +8219,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270604T083000
 DTEND;TZID=America/New_York:20270604T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -8235,13 +8236,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -8360,8 +8361,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -8378,15 +8379,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -8560,8 +8560,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -8578,14 +8578,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -8656,8 +8657,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270702T083000
 DTEND;TZID=America/New_York:20270702T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -8673,13 +8674,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -8703,8 +8704,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270714T083000
 DTEND;TZID=America/New_York:20270714T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -8721,15 +8722,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -8998,8 +8998,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -9016,14 +9016,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -9049,8 +9050,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270806T083000
 DTEND;TZID=America/New_York:20270806T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -9066,13 +9067,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -9145,8 +9146,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270811T083000
 DTEND;TZID=America/New_York:20270811T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -9163,15 +9164,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -9341,8 +9341,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -9359,14 +9359,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -9392,8 +9393,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270903T083000
 DTEND;TZID=America/New_York:20270903T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -9409,13 +9410,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -9488,8 +9489,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20270914T083000
 DTEND;TZID=America/New_York:20270914T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -9506,15 +9507,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -9734,8 +9734,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -9752,14 +9752,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -9830,8 +9831,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271008T083000
 DTEND;TZID=America/New_York:20271008T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -9847,13 +9848,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：免费数据源尚未提供本统计期数值（源端最新
- 数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，经
-  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
- ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
- ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
- hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
-  日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
+ （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
+ tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
+ .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
+ bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
+ 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
+ 准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -9877,8 +9878,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -9895,15 +9896,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -10077,8 +10077,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -10095,14 +10095,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -10128,8 +10129,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271105T083000
 DTEND;TZID=America/New_York:20271105T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -10145,13 +10146,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
  ：本次自动获取失败\n失业率：本次自动获取失败\n平均
- 时薪同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，
- 经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n
- 🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.g
- ov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.go
- v/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 202
- 7 日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 时薪同比：本次自动获取失败\n数据来源：美国劳工统计
+ 局（BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.to
+ c.htm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://
+ www.bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://w
+ ww.bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -10175,8 +10176,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -10193,15 +10194,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -10470,8 +10470,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -10488,14 +10488,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -10521,8 +10522,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271203T083000
 DTEND;TZID=America/New_York:20271203T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -10538,13 +10539,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
  ：本次自动获取失败\n失业率：本次自动获取失败\n平均
- 时薪同比：免费数据源尚未提供本统计期数值（源端最
- 新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS，
- 经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n
- 🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.g
- ov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.go
- v/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 202
- 7 日程，已核对至 2026-11-22；后续以官方最新公告为准。
+ 时薪同比：本次自动获取失败\n数据来源：美国劳工统计
+ 局（BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.to
+ c.htm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://
+ www.bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://w
+ ww.bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS
+  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
+ 告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -10613,8 +10614,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112508
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112509
 DTSTART;TZID=America/New_York:20271210T083000
 DTEND;TZID=America/New_York:20271210T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -10631,15 +10632,14 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
   前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：免费数据源尚未提供本统计期数值（源端最新数据期 2
- 026-11-01）\n核心 CPI 同比：本次自动获取失败\n核心 CPI 环
- 比（季调）：免费数据源尚未提供本统计期数值（源端
- 最新数据期 2026-11-01）\n数据来源：美国劳工统计局（BLS
- ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
- \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
- 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
- 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
- 官方最新公告为准。
+ ：本次自动获取失败\n核心 CPI 同比：本次自动获取失败\
+ n核心 CPI 环比（季调）：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-11-01）\n数据来源：美国劳工
+ 统计局（BLS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/
+ \n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.ht
+ m\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-2
+ 2；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -10813,8 +10813,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T045352Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261220T171719Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -10831,14 +10831,15 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：免费数据源尚
  未提供本统计期数值（源端最新数据期 2026-10-01）\n核心
-  PCE 同比：本次自动获取失败\n核心 PCE 环比：本次自动
- 获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获取
- ）\nhttps://www.bea.gov/data/personal-consumption-expenditures-price-inde
- x\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\nhttps://www.
- bea.gov/data/personal-consumption-expenditures-price-index\n\n🔗 官方
- 日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\
- n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最新日
- 程为准。
+  PCE 同比：免费数据源尚未提供本统计期数值（源端最新
+ 数据期 2026-10-01）\n核心 PCE 环比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2026-10-01）\n数据来源：
+ 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
+ /personal-consumption-expenditures-price-index\n\n🏛️ 官方来源：\
+ n美国经济分析局（BEA）\nhttps://www.bea.gov/data/personal-consump
+ tion-expenditures-price-index\n\n🔗 官方日程：\nhttps://www.bea.gov
+ /news/schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布
+ 日程整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
