@@ -623,8 +623,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -669,8 +669,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -685,14 +685,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -716,8 +717,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270305T083000
 DTEND;TZID=America/New_York:20270305T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -732,14 +733,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -763,8 +765,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270402T083000
 DTEND;TZID=America/New_York:20270402T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -779,14 +781,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -810,8 +813,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270507T083000
 DTEND;TZID=America/New_York:20270507T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -826,14 +829,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -857,8 +861,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270604T083000
 DTEND;TZID=America/New_York:20270604T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -873,14 +877,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -904,8 +909,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270702T083000
 DTEND;TZID=America/New_York:20270702T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -920,14 +925,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -951,8 +957,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270806T083000
 DTEND;TZID=America/New_York:20270806T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -967,14 +973,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -998,8 +1005,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270903T083000
 DTEND;TZID=America/New_York:20270903T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -1014,14 +1021,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -1045,8 +1053,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271008T083000
 DTEND;TZID=America/New_York:20271008T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -1061,14 +1069,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
- 本次自动获取失败\n失业率：本次自动获取失败\n平均时
- 薪同比：本次自动获取失败\n数据来源：美国劳工统计局
- （BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.h
- tm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www
- .bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.
- bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官
- 方 2027 日程，已核对至 2026-11-22；后续以官方最新公告为
- 准。
+ 本次自动获取失败\n失业率：免费数据源尚未提供本统计
+ 期数值（源端最新数据期 2026-11-01）\n平均时薪同比：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
+ -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
+ ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
+ n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
+ oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
+ empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
+  2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -1092,8 +1101,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271105T083000
 DTEND;TZID=America/New_York:20271105T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -1108,14 +1117,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜
  ↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
- ：本次自动获取失败\n失业率：本次自动获取失败\n平均
- 时薪同比：本次自动获取失败\n数据来源：美国劳工统计
- 局（BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.to
- c.htm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://
- www.bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://w
- ww.bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS
-  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
- 告为准。
+ ：本次自动获取失败\n失业率：免费数据源尚未提供本统
+ 计期数值（源端最新数据期 2026-11-01）\n平均时薪同比：
+ 免费数据源尚未提供本统计期数值（源端最新数据期 2026
+ -11-01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）
+ \nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源
+ ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/emps
+ it.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_rele
+ ase/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对
+ 至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -1139,8 +1149,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T171719Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261220T213150Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271203T083000
 DTEND;TZID=America/New_York:20271203T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -1155,14 +1165,15 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  ｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美股　↗｜
  ↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
- ：本次自动获取失败\n失业率：本次自动获取失败\n平均
- 时薪同比：本次自动获取失败\n数据来源：美国劳工统计
- 局（BLS，经 FRED 获取）\nhttps://www.bls.gov/news.release/empsit.to
- c.htm\n\n🏛️ 官方来源：\n美国劳工统计局（BLS）\nhttps://
- www.bls.gov/news.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://w
- ww.bls.gov/schedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS
-  官方 2027 日程，已核对至 2026-11-22；后续以官方最新公
- 告为准。
+ ：本次自动获取失败\n失业率：免费数据源尚未提供本统
+ 计期数值（源端最新数据期 2026-11-01）\n平均时薪同比：
+ 免费数据源尚未提供本统计期数值（源端最新数据期 2026
+ -11-01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）
+ \nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源
+ ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/emps
+ it.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_rele
+ ase/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对
+ 至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
