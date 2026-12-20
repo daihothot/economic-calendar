@@ -2216,8 +2216,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270115T083000
 DTEND;TZID=America/New_York:20270115T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2414,8 +2414,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270217T083000
 DTEND;TZID=America/New_York:20270217T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2432,15 +2432,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -2566,8 +2565,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270316T083000
 DTEND;TZID=America/New_York:20270316T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2584,15 +2583,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -2667,8 +2665,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270416T083000
 DTEND;TZID=America/New_York:20270416T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2685,15 +2683,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -2816,8 +2813,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270514T083000
 DTEND;TZID=America/New_York:20270514T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2834,15 +2831,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -2968,8 +2964,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270616T083000
 DTEND;TZID=America/New_York:20270616T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -2986,15 +2982,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3069,8 +3064,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270716T083000
 DTEND;TZID=America/New_York:20270716T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3087,15 +3082,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3218,8 +3212,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270816T083000
 DTEND;TZID=America/New_York:20270816T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3236,15 +3230,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3319,8 +3312,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20270916T083000
 DTEND;TZID=America/New_York:20270916T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3337,15 +3330,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3420,8 +3412,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271015T083000
 DTEND;TZID=America/New_York:20271015T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3438,15 +3430,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3569,8 +3560,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271116T083000
 DTEND;TZID=America/New_York:20271116T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3587,15 +3578,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -3670,8 +3660,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261219T211313Z
-SEQUENCE:2026112505
+LAST-MODIFIED:20261220T045352Z
+SEQUENCE:2026112506
 DTSTART;TZID=America/New_York:20271215T083000
 DTEND;TZID=America/New_York:20271215T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -3688,15 +3678,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
