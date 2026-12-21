@@ -2159,8 +2159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2026-q3-third@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112310
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112311
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第三次估算）（⭐
@@ -2258,8 +2258,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2026-q4-advance@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -2307,8 +2307,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2026-q4@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270129T110000
 DTEND;TZID=Europe/Brussels:20270129T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -2457,8 +2457,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2026-q4-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第二次估算）（⭐
@@ -2608,8 +2608,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2026-q4-third@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第三次估算）（⭐
@@ -2709,8 +2709,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q1-advance@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -2726,14 +2726,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，初值）\n⭐⭐⭐
  益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美
  股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值
  ：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实际
-  GDP 环比年化（当前官方修订值）：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-07-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美国经济分析
- 局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🔗
-  官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状
- 态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最
- 新日程为准。
+  GDP 环比年化（当前官方修订值）：本次自动获取失败\n
+ 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
+ ww.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美
+ 国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-p
+ roduct\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n
+ 📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍
+ 应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -2759,8 +2758,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q1@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270430T110000
 DTEND;TZID=Europe/Brussels:20270430T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -2775,15 +2774,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
@@ -2859,8 +2858,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q1-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第二次估算）（⭐
@@ -2876,14 +2875,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第二次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3011,8 +3009,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q1-third@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第三次估算）（⭐
@@ -3028,14 +3026,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第三次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3113,8 +3110,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q2-advance@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -3130,14 +3127,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，初值）\n⭐⭐⭐
  益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美
  股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值
  ：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实际
-  GDP 环比年化（当前官方修订值）：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-07-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美国经济分析
- 局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🔗
-  官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状
- 态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最
- 新日程为准。
+  GDP 环比年化（当前官方修订值）：本次自动获取失败\n
+ 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
+ ww.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美
+ 国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-p
+ roduct\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n
+ 📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍
+ 应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3163,8 +3159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q2@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270730T110000
 DTEND;TZID=Europe/Brussels:20270730T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -3179,15 +3175,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
@@ -3263,8 +3259,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q2-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第二次估算）（⭐
@@ -3280,14 +3276,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第二次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3365,8 +3360,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q2-third@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第三次估算）（⭐
@@ -3382,14 +3377,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第三次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3467,8 +3461,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q3-advance@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -3484,14 +3478,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，初值）\n⭐⭐⭐
  益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜美
  股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值
  ：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实际
-  GDP 环比年化（当前官方修订值）：免费数据源尚未提供
- 本统计期数值（源端最新数据期 2026-07-01）\n数据来源：
- 美国经济分析局（BEA，经 FRED 获取）\nhttps://www.bea.gov/data
- /gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美国经济分析
- 局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🔗
-  官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日程状
- 态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 BEA 最
- 新日程为准。
+  GDP 环比年化（当前官方修订值）：本次自动获取失败\n
+ 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
+ ww.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n美
+ 国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domestic-p
+ roduct\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n
+ 📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍
+ 应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3517,8 +3510,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q3@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20271029T110000
 DTEND;TZID=Europe/Brussels:20271029T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -3533,15 +3526,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
@@ -3617,8 +3610,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q3-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第二次估算）（⭐
@@ -3634,14 +3627,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第二次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响
@@ -3719,8 +3711,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2027-q3-third@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112506
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112507
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T090000
 SUMMARY:🇺🇸 美国 GDP（国内生产总值，第三次估算）（⭐
@@ -3736,14 +3728,13 @@ DESCRIPTION:🇺🇸 美国 GDP（国内生产总值，第三次估算）\n
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
- 据源尚未提供本统计期数值（源端最新数据期 2026-07-01）
- \n数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps:/
- /www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官方来源：\n
- 美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp/gross-domesti
- c-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\
- n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程整理；日期
- 仍应以 BEA 最新日程为准。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
+ 动获取失败\n数据来源：美国经济分析局（BEA，经 FRED 获
+ 取）\nhttps://www.bea.gov/data/gdp/gross-domestic-product\n\n🏛️ 官
+ 方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data/gdp
+ /gross-domestic-product\n\n🔗 官方日程：\nhttps://www.bea.gov/news/
+ schedule/full\n\n📋 日程状态：\n依据 BEA 2027 新闻发布日程
+ 整理；日期仍应以 BEA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/gdp/gross-domestic-product
 CATEGORIES:经济增长,美国,高影响

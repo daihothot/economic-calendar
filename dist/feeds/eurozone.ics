@@ -2284,8 +2284,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2026-q4@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270129T110000
 DTEND;TZID=Europe/Brussels:20270129T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -2773,8 +2773,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q1@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270430T110000
 DTEND;TZID=Europe/Brussels:20270430T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -2789,15 +2789,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
@@ -3166,8 +3166,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q2@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20270730T110000
 DTEND;TZID=Europe/Brussels:20270730T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -3182,15 +3182,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
@@ -3559,8 +3559,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eu-gdp-flash-2027-q3@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112504
+LAST-MODIFIED:20261221T053040Z
+SEQUENCE:2026112505
 DTSTART;TZID=Europe/Brussels:20271029T110000
 DTEND;TZID=Europe/Brussels:20271029T113000
 SUMMARY:🇪🇺 欧元区 GDP 初步快报（⭐⭐⭐ 高影响）
@@ -3575,15 +3575,15 @@ DESCRIPTION:🇪🇺 欧元区 GDP 初步快报\n⭐⭐⭐ 高影响\n\n⏰
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜欧洲股市
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比（当前官方修订值）：免费数据源尚未提供本统计
- 期数值（源端最新数据期 2026-07-01）\n数据来源：欧盟统
- 计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.eu/eurostat/web/
- national-accounts\n\n🏛️ 官方来源：\n欧盟统计局（Eurostat
- ）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n🔗 官方日
- 程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\n\n📋 日程
- 状态：\n依据 Eurostat 欧元指标发布日历（t+30 初值）整理
- ；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、10 月 29 日四
- 场均已确认（2026-11-25 核对 Eurostat 官方发布日历）。
+  环比（当前官方修订值）：本次自动获取失败\n数据来
+ 源：欧盟统计局（Eurostat，经 FRED 获取）\nhttps://ec.europa.e
+ u/eurostat/web/national-accounts\n\n🏛️ 官方来源：\n欧盟统计
+ 局（Eurostat）\nhttps://ec.europa.eu/eurostat/web/national-accounts\n\n
+ 🔗 官方日程：\nhttps://ec.europa.eu/eurostat/news/release-calendar\
+ n\n📋 日程状态：\n依据 Eurostat 欧元指标发布日历（t+30
+  初值）整理；2027 年 1 月 29 日、4 月 30 日、7 月 30 日、1
+ 0 月 29 日四场均已确认（2026-11-25 核对 Eurostat 官方发布
+ 日历）。
 LOCATION:欧盟统计局（线上发布）
 URL:https://ec.europa.eu/eurostat/web/national-accounts
 CATEGORIES:经济增长,欧元区,高影响
