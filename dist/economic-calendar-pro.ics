@@ -1601,8 +1601,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2025-q4-first@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112315
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112316
 DTSTART;TZID=Asia/Tokyo:20260216T085000
 DTEND;TZID=Asia/Tokyo:20260216T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -1618,13 +1618,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，初值）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n日本内
+ 阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -2364,8 +2365,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2025-q4-second@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112315
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112316
 DTSTART;TZID=Asia/Tokyo:20260310T085000
 DTEND;TZID=Asia/Tokyo:20260310T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，二次估算）（⭐⭐
@@ -2381,14 +2382,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，二次估算）\n⭐
  本国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜日经指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
- 动获取失败\n数据来源：日本内阁府经济社会综合研究所
- （ESRI，经 DBnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.h
- tml\n\n🏛️ 官方来源：\n日本内阁府经济社会综合研究所
- （ESRI）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日
- 程：\nhttps://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋
-  日程状态：\n日本内阁府 ESRI 官方国民经济核算发布日
- 程。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2025-04-01）
+ \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
+ Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
+  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
+ tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
+ /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
+ ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -3069,8 +3070,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-03@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20260331T093000
 DTEND;TZID=Asia/Shanghai:20260331T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -3515,8 +3516,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-03@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260410T093000
 DTEND;TZID=Asia/Shanghai:20260410T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -3614,8 +3615,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-gdp-2026-q1@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112321
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112322
 DTSTART;TZID=Asia/Shanghai:20260416T100000
 DTEND;TZID=Asia/Shanghai:20260416T103000
 SUMMARY:🇨🇳 中国 GDP / 国民经济运行情况（⭐⭐⭐ 高影
@@ -4170,8 +4171,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-04@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20260430T093000
 DTEND;TZID=Asia/Shanghai:20260430T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -4187,14 +4188,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -4566,8 +4569,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-04@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260511T093000
 DTEND;TZID=Asia/Shanghai:20260511T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -4583,14 +4586,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -4772,8 +4777,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q1-first@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112315
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112316
 DTSTART;TZID=Asia/Tokyo:20260519T085000
 DTEND;TZID=Asia/Tokyo:20260519T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -4789,13 +4794,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，初值）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n日本内
+ 阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -5127,8 +5133,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-05@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20260531T093000
 DTEND;TZID=Asia/Shanghai:20260531T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -5144,14 +5150,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -5373,8 +5381,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q1-second@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112315
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112316
 DTSTART;TZID=Asia/Tokyo:20260608T085000
 DTEND;TZID=Asia/Tokyo:20260608T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，二次估算）（⭐⭐
@@ -5390,14 +5398,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，二次估算）\n⭐
  本国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜日经指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
- 动获取失败\n数据来源：日本内阁府经济社会综合研究所
- （ESRI，经 DBnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.h
- tml\n\n🏛️ 官方来源：\n日本内阁府经济社会综合研究所
- （ESRI）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日
- 程：\nhttps://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋
-  日程状态：\n日本内阁府 ESRI 官方国民经济核算发布日
- 程。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2025-04-01）
+ \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
+ Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
+  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
+ tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
+ /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
+ ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -5475,8 +5483,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-05@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260610T093000
 DTEND;TZID=Asia/Shanghai:20260610T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -5492,14 +5500,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -6182,8 +6192,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-06@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20260630T093000
 DTEND;TZID=Asia/Shanghai:20260630T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -6199,14 +6209,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -6522,8 +6534,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-06@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260709T093000
 DTEND;TZID=Asia/Shanghai:20260709T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -6539,14 +6551,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -6673,8 +6687,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-gdp-2026-q2@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112321
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112322
 DTSTART;TZID=Asia/Shanghai:20260715T100000
 DTEND;TZID=Asia/Shanghai:20260715T103000
 SUMMARY:🇨🇳 中国 GDP / 国民经济运行情况（⭐⭐⭐ 高影
@@ -6690,15 +6704,17 @@ DESCRIPTION:🇨🇳 中国 GDP / 国民经济运行情况\n⭐⭐⭐ 高
  ｜中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　
  ↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期
- \n\n📌 前值：\n当季实际 GDP 同比：本次自动获取失败\n
- 年内累计实际 GDP 同比：本次自动获取失败\n实际 GDP 环
- 比：本次自动获取失败\n数据来源：中国国家统计局（NBS
- ，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️
-  官方来源：\n中华人民共和国国家统计局（NBS）\nhttps://w
- ww.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn
- /xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国
- 家统计局 2026 年主要统计信息发布日程表中的初步计划
- ；官方明确提示日期可能调整。
+ \n\n📌 前值：\n当季实际 GDP 同比：免费数据源尚未提供
+ 本统计期数值（源端最新数据期 2025-10-01）\n年内累计实
+ 际 GDP 同比：免费数据源尚未提供本统计期数值（源端最
+ 新数据期 2025-10-01）\n实际 GDP 环比：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-10-01）\n数据来源
+ ：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www.stats
+ .gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国国家
+ 统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程
+ ：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n
+ \n📋 日程状态：\n国家统计局 2026 年主要统计信息发布
+ 日程表中的初步计划；官方明确提示日期可能调整。
 LOCATION:国家统计局国民经济运行发布（线上）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:经济增长,中国,高影响
@@ -7335,8 +7351,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-07@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20260731T093000
 DTEND;TZID=Asia/Shanghai:20260731T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -7352,14 +7368,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -7626,8 +7644,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-07@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260809T093000
 DTEND;TZID=Asia/Shanghai:20260809T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -7643,14 +7661,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -7832,8 +7852,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q2-first@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112316
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112317
 DTSTART;TZID=Asia/Tokyo:20260817T085000
 DTEND;TZID=Asia/Tokyo:20260817T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -7849,13 +7869,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，初值）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n日本内
+ 阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -8187,8 +8208,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-08@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112318
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112319
 DTSTART;TZID=Asia/Shanghai:20260831T093000
 DTEND;TZID=Asia/Shanghai:20260831T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -8204,14 +8225,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -8433,8 +8456,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q2-second@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112316
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112317
 DTSTART;TZID=Asia/Tokyo:20260908T085000
 DTEND;TZID=Asia/Tokyo:20260908T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，二次估算）（⭐⭐
@@ -8450,14 +8473,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，二次估算）\n⭐
  本国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜日经指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
- 动获取失败\n数据来源：日本内阁府经济社会综合研究所
- （ESRI，经 DBnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.h
- tml\n\n🏛️ 官方来源：\n日本内阁府经济社会综合研究所
- （ESRI）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日
- 程：\nhttps://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋
-  日程状态：\n日本内阁府 ESRI 官方国民经济核算发布日
- 程。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2025-04-01）
+ \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
+ Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
+  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
+ tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
+ /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
+ ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -8483,8 +8506,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-08@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112333
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112334
 DTSTART;TZID=Asia/Shanghai:20260909T093000
 DTEND;TZID=Asia/Shanghai:20260909T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -8500,14 +8523,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -9243,8 +9268,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-09@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112318
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112319
 DTSTART;TZID=Asia/Shanghai:20260930T093000
 DTEND;TZID=Asia/Shanghai:20260930T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -9260,14 +9285,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -9633,8 +9660,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-09@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112334
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112335
 DTSTART;TZID=Asia/Shanghai:20261014T093000
 DTEND;TZID=Asia/Shanghai:20261014T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -9650,14 +9677,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -9787,8 +9816,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-gdp-2026-q3@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112322
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112323
 DTSTART;TZID=Asia/Shanghai:20261019T100000
 DTEND;TZID=Asia/Shanghai:20261019T103000
 SUMMARY:🇨🇳 中国 GDP / 国民经济运行情况（⭐⭐⭐ 高影
@@ -9804,15 +9833,17 @@ DESCRIPTION:🇨🇳 中国 GDP / 国民经济运行情况\n⭐⭐⭐ 高
  券｜中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜
  ↘\n📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin
  　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预
- 期\n\n📌 前值：\n当季实际 GDP 同比：本次自动获取失败\
- n年内累计实际 GDP 同比：本次自动获取失败\n实际 GDP 环
- 比：本次自动获取失败\n数据来源：中国国家统计局（NBS
- ，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️
-  官方来源：\n中华人民共和国国家统计局（NBS）\nhttps://w
- ww.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn
- /xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国
- 家统计局 2026 年主要统计信息发布日程表中的初步计划
- ；官方明确提示日期可能调整。
+ 期\n\n📌 前值：\n当季实际 GDP 同比：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-10-01）\n年内累计
+ 实际 GDP 同比：免费数据源尚未提供本统计期数值（源端
+ 最新数据期 2025-10-01）\n实际 GDP 环比：免费数据源尚未
+ 提供本统计期数值（源端最新数据期 2025-10-01）\n数据来
+ 源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www.st
+ ats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国国
+ 家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日
+ 程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.htm
+ l\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息发
+ 布日程表中的初步计划；官方明确提示日期可能调整。
 LOCATION:国家统计局国民经济运行发布（线上）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:经济增长,中国,高影响
@@ -10490,8 +10521,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-10@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112318
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112319
 DTSTART;TZID=Asia/Shanghai:20261031T093000
 DTEND;TZID=Asia/Shanghai:20261031T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -10507,14 +10538,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -10685,8 +10718,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-10@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112334
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112335
 DTSTART;TZID=Asia/Shanghai:20261109T093000
 DTEND;TZID=Asia/Shanghai:20261109T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -10702,14 +10735,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -10838,8 +10873,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q3-first@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112316
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112317
 DTSTART;TZID=Asia/Tokyo:20261116T085000
 DTEND;TZID=Asia/Tokyo:20261116T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，初值）（⭐⭐⭐
@@ -10855,13 +10890,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，初值）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n日本内
+ 阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -11350,8 +11386,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20261130T093000
 DTEND;TZID=Asia/Shanghai:20261130T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -11367,14 +11403,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -11596,8 +11634,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q3-second@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112316
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112317
 DTSTART;TZID=Asia/Tokyo:20261208T085000
 DTEND;TZID=Asia/Tokyo:20261208T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值，二次估算）（⭐⭐
@@ -11613,14 +11651,14 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值，二次估算）\n⭐
  本国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊
   股票｜日经指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘
  \n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\n实际 GDP 环比年化（当前官方修订值）：本次自
- 动获取失败\n数据来源：日本内阁府经济社会综合研究所
- （ESRI，经 DBnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.h
- tml\n\n🏛️ 官方来源：\n日本内阁府经济社会综合研究所
- （ESRI）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日
- 程：\nhttps://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋
-  日程状态：\n日本内阁府 ESRI 官方国民经济核算发布日
- 程。
+  前值：\n实际 GDP 环比年化（当前官方修订值）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2025-04-01）
+ \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
+ Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
+  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
+ tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
+ /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
+ ：\n日本内阁府 ESRI 官方国民经济核算发布日程。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -11646,8 +11684,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-cpi-ppi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112334
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112335
 DTSTART;TZID=Asia/Shanghai:20261209T093000
 DTEND;TZID=Asia/Shanghai:20261209T100000
 SUMMARY:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产者价
@@ -11663,14 +11701,16 @@ DESCRIPTION:🇨🇳 中国 CPI / PPI（居民消费价格与工业生产
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\nCPI 同比：本次自动获取失败\nPPI 同比：本
- 次自动获取失败\n数据来源：中国国家统计局（NBS，经 DB
- nomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来
- 源：\n中华人民共和国国家统计局（NBS）\nhttps://www.stats.g
- ov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/t
- zgg/202512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局
-  2026 年主要统计信息发布日程表中的初步计划；官方明
- 确提示日期可能调整。
+ n📌 前值：\nCPI 同比：免费数据源尚未提供本统计期数
+ 值（源端最新数据期 2026-02-01）\nPPI 同比：免费数据源尚
+ 未提供本统计期数值（源端最新数据期 2026-02-01）\n数据
+ 来源：中国国家统计局（NBS，经 DBnomics 获取）\nhttps://www
+ .stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：\n中华人民共和国
+ 国家统计局（NBS）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方
+ 日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.
+ html\n\n📋 日程状态：\n国家统计局 2026 年主要统计信息
+ 发布日程表中的初步计划；官方明确提示日期可能调整
+ 。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:通胀,中国,高影响
@@ -12249,8 +12289,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112326
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112327
 DTSTART;TZID=Asia/Tokyo:20261218T083000
 DTEND;TZID=Asia/Tokyo:20261218T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -12447,8 +12487,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-11@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -12540,8 +12580,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-12@economic-calendar-pro
 DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112317
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112318
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -12557,14 +12597,16 @@ DESCRIPTION:🇨🇳 中国官方制造业 / 非制造业 PMI\n⭐⭐⭐
  中国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n
  📊 股票｜A 股与港股　↗｜↘\n₿ 加密资产｜Bitcoin　↗
  ｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\
- n📌 前值：\n制造业 PMI：本次自动获取失败\n非制造业商
- 务活动指数：本次自动获取失败\n数据来源：中国国家统
- 计局（NBS，经 DBnomics 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n
- \n🏛️ 官方来源：\n中华人民共和国国家统计局（NBS）\n
- https://www.stats.gov.cn/sj/zxfb/\n\n🔗 官方日程：\nhttps://www.sta
- ts.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n📋 日程状态
- ：\n国家统计局 2026 年主要统计信息发布日程表中的初步
- 计划；官方明确提示日期可能调整。
+ n📌 前值：\n制造业 PMI：免费数据源尚未提供本统计期
+ 数值（源端最新数据期 2026-02-01）\n非制造业商务活动指
+ 数：免费数据源尚未提供本统计期数值（源端最新数据
+ 期 2026-02-01）\n数据来源：中国国家统计局（NBS，经 DBnomi
+ cs 获取）\nhttps://www.stats.gov.cn/sj/zxfb/\n\n🏛️ 官方来源：
+ \n中华人民共和国国家统计局（NBS）\nhttps://www.stats.gov.cn/
+ sj/zxfb/\n\n🔗 官方日程：\nhttps://www.stats.gov.cn/xw/tjxw/tzgg/20
+ 2512/t20251224_1962137.html\n\n📋 日程状态：\n国家统计局 2026
+  年主要统计信息发布日程表中的初步计划；官方明确提
+ 示日期可能调整。
 LOCATION:国家统计局（线上发布）
 URL:https://www.stats.gov.cn/sj/zxfb/
 CATEGORIES:PMI 与景气调查,中国,高影响
@@ -12641,8 +12683,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -12687,8 +12729,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -12782,8 +12824,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270115T083000
 DTEND;TZID=America/New_York:20270115T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -12879,8 +12921,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270122T083000
 DTEND;TZID=Asia/Tokyo:20270122T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -12896,16 +12938,18 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
- 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
- 食品及能源）：本次自动获取失败\n数据来源：日本总务
- 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
- /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
- reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
- 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
- 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
- 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
- 官方滚动公布后补入。
+ 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
+ -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
+ \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
+ //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
+ 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
+ glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
+ ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
+ PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
+  日），余下月份待官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -12975,8 +13019,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-01-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270127T140000
 DTEND;TZID=America/New_York:20270127T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -13119,8 +13163,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-12@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -13136,15 +13180,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -13365,8 +13408,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -13382,14 +13425,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -13413,8 +13455,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -13430,16 +13472,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -13513,8 +13555,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q4-first@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270215T085000
 DTEND;TZID=Asia/Tokyo:20270215T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值）（⭐⭐⭐ 高影响
@@ -13530,15 +13572,16 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值）\n⭐⭐⭐ 高影
  ↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经指数
  　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\
  n官方数据源不提供市场一致预期\n\n📌 前值：\n实际 GDP
-  环比年化（当前官方修订值）：本次自动获取失败\n数
- 据来源：日本内阁府经济社会综合研究所（ESRI，经 DBnomi
- cs 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官
- 方来源：\n日本内阁府经济社会综合研究所（ESRI）\nhttps:
- //www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www
- .esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n
- 依据日本内阁府经济社会综合研究所（ESRI）发布日程整
- 理；2027 年第一季度初值日期尚未固定（按规则待定），
- 余下季度待官方滚动公布后补入。
+  环比年化（当前官方修订值）：免费数据源尚未提供本
+ 统计期数值（源端最新数据期 2025-04-01）\n数据来源：日
+ 本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）\nh
+ ttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源：\n日
+ 本内阁府经济社会综合研究所（ESRI）\nhttps://www.esri.cao.go
+ .jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao.go.jp/e
+ n/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n依据日本内阁
+ 府经济社会综合研究所（ESRI）发布日程整理；2027 年第
+ 一季度初值日期尚未固定（按规则待定），余下季度待
+ 官方滚动公布后补入。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -13563,8 +13606,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270217T083000
 DTEND;TZID=America/New_York:20270217T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -13581,15 +13624,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -13660,8 +13702,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270219T083000
 DTEND;TZID=Asia/Tokyo:20270219T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -13677,16 +13719,18 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
- 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
- 食品及能源）：本次自动获取失败\n数据来源：日本总务
- 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
- /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
- reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
- 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
- 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
- 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
- 官方滚动公布后补入。
+ 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
+ -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
+ \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
+ //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
+ 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
+ glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
+ ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
+ PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
+  日），余下月份待官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -13761,8 +13805,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-01@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -13778,15 +13822,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -13863,8 +13906,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270305T083000
 DTEND;TZID=America/New_York:20270305T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -13880,14 +13923,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -13911,8 +13953,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2026-q4-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270309T085000
 DTEND;TZID=Asia/Tokyo:20270309T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值）（⭐⭐⭐ 高影响
@@ -13928,15 +13970,16 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值）\n⭐⭐⭐ 高影
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n依据日本内阁府经济社会综合研究所（ESRI）发布日
- 程整理；2027 年第一季度初值日期尚未固定（按规则待定
- ），余下季度待官方滚动公布后补入。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n依据日
+ 本内阁府经济社会综合研究所（ESRI）发布日程整理；2027
+  年第一季度初值日期尚未固定（按规则待定），余下季
+ 度待官方滚动公布后补入。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -13961,8 +14004,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -13978,16 +14021,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -14061,8 +14104,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270316T083000
 DTEND;TZID=America/New_York:20270316T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -14079,15 +14122,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -14113,8 +14155,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-03-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270317T140000
 DTEND;TZID=America/New_York:20270317T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -14395,8 +14437,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-cpi-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270319T083000
 DTEND;TZID=Asia/Tokyo:20270319T090000
 SUMMARY:🇯🇵 日本全国 CPI（消费者物价指数）（⭐⭐⭐
@@ -14412,16 +14454,18 @@ DESCRIPTION:🇯🇵 日本全国 CPI（消费者物价指数）\n⭐⭐⭐
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n全
- 国 CPI 同比：本次自动获取失败\n核心 CPI 同比（除生鲜
- 食品）：本次自动获取失败\n核心核心 CPI 同比（除生鲜
- 食品及能源）：本次自动获取失败\n数据来源：日本总务
- 省统计局（经 DBnomics 获取）\nhttps://www.stat.go.jp/english/data
- /cpi/\n\n🏛️ 官方来源：\n日本总务省统计局（Statistics Bu
- reau of Japan）\nhttps://www.stat.go.jp/english/data/cpi/\n\n🔗 官方
- 日程：\nhttps://www.stat.go.jp/english/data/cpi/1582.html\n\n📋 日
- 程状态：\n依据日本总务省统计局 CPI 发布日程整理；目
- 前仅公布至 2027 年 2 月数据（3 月 19 日），余下月份待
- 官方滚动公布后补入。
+ 国 CPI 同比：免费数据源尚未提供本统计期数值（源端最
+ 新数据期 2026-10-01）\n核心 CPI 同比（除生鲜食品）：免
+ 费数据源尚未提供本统计期数值（源端最新数据期 2026-10
+ -01）\n核心核心 CPI 同比（除生鲜食品及能源）：免费数
+ 据源尚未提供本统计期数值（源端最新数据期 2026-10-01）
+ \n数据来源：日本总务省统计局（经 DBnomics 获取）\nhttps:
+ //www.stat.go.jp/english/data/cpi/\n\n🏛️ 官方来源：\n日本总
+ 务省统计局（Statistics Bureau of Japan）\nhttps://www.stat.go.jp/en
+ glish/data/cpi/\n\n🔗 官方日程：\nhttps://www.stat.go.jp/english/da
+ ta/cpi/1582.html\n\n📋 日程状态：\n依据日本总务省统计局 C
+ PI 发布日程整理；目前仅公布至 2027 年 2 月数据（3 月 19
+  日），余下月份待官方滚动公布后补入。
 LOCATION:日本总务省统计局（线上发布）
 URL:https://www.stat.go.jp/english/data/cpi/
 CATEGORIES:通胀,日本,高影响
@@ -14496,8 +14540,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-02@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -14513,15 +14557,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -14647,8 +14690,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270402T083000
 DTEND;TZID=America/New_York:20270402T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -14664,14 +14707,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -14740,8 +14782,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270413T083000
 DTEND;TZID=America/New_York:20270413T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -14757,16 +14799,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -14840,8 +14882,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270416T083000
 DTEND;TZID=America/New_York:20270416T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -14858,15 +14900,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -14939,8 +14980,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-04-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270428T140000
 DTEND;TZID=America/New_York:20270428T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -15127,8 +15168,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-03@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -15144,15 +15185,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -15373,8 +15413,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270507T083000
 DTEND;TZID=America/New_York:20270507T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -15390,14 +15430,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -15421,8 +15460,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270512T083000
 DTEND;TZID=America/New_York:20270512T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -15438,16 +15477,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -15521,8 +15560,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270514T083000
 DTEND;TZID=America/New_York:20270514T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -15539,15 +15578,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -15667,8 +15705,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-04@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -15684,15 +15722,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -15769,8 +15806,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270604T083000
 DTEND;TZID=America/New_York:20270604T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -15786,14 +15823,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -15817,8 +15853,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jp-gdp-2027-q1-second@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T120547Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=Asia/Tokyo:20270608T085000
 DTEND;TZID=Asia/Tokyo:20270608T092000
 SUMMARY:🇯🇵 日本 GDP（国内生产总值）（⭐⭐⭐ 高影响
@@ -15834,15 +15870,16 @@ DESCRIPTION:🇯🇵 日本 GDP（国内生产总值）\n⭐⭐⭐ 高影
  率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票｜日经
  指数　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测
  值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n实
- 际 GDP 环比年化（当前官方修订值）：本次自动获取失败
- \n数据来源：日本内阁府经济社会综合研究所（ESRI，经 D
- Bnomics 获取）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️
-  官方来源：\n日本内阁府经济社会综合研究所（ESRI）\nht
- tps://www.esri.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps:/
- /www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态
- ：\n依据日本内阁府经济社会综合研究所（ESRI）发布日
- 程整理；2027 年第一季度初值日期尚未固定（按规则待定
- ），余下季度待官方滚动公布后补入。
+ 际 GDP 环比年化（当前官方修订值）：免费数据源尚未提
+ 供本统计期数值（源端最新数据期 2025-04-01）\n数据来源
+ ：日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取
+ ）\nhttps://www.esri.cao.go.jp/en/sna/menu.html\n\n🏛️ 官方来源
+ ：\n日本内阁府经济社会综合研究所（ESRI）\nhttps://www.esr
+ i.cao.go.jp/en/sna/menu.html\n\n🔗 官方日程：\nhttps://www.esri.cao
+ .go.jp/en/sna/kouhyou/kouhyou_top.html\n\n📋 日程状态：\n依据日
+ 本内阁府经济社会综合研究所（ESRI）发布日程整理；2027
+  年第一季度初值日期尚未固定（按规则待定），余下季
+ 度待官方滚动公布后补入。
 LOCATION:日本内阁府（线上发布）
 URL:https://www.esri.cao.go.jp/en/sna/menu.html
 CATEGORIES:经济增长,日本,高影响
@@ -15867,8 +15904,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-06-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270609T140000
 DTEND;TZID=America/New_York:20270609T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -15962,8 +15999,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -15979,16 +16016,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -16249,8 +16286,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270616T083000
 DTEND;TZID=America/New_York:20270616T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -16267,15 +16304,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -16350,8 +16386,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-05@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -16367,15 +16403,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -16497,8 +16532,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270702T083000
 DTEND;TZID=America/New_York:20270702T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -16514,14 +16549,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -16545,8 +16579,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270714T083000
 DTEND;TZID=America/New_York:20270714T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -16562,16 +16596,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -16645,8 +16679,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270716T083000
 DTEND;TZID=America/New_York:20270716T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -16663,15 +16697,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -16884,8 +16917,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-07-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270728T140000
 DTEND;TZID=America/New_York:20270728T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -17028,8 +17061,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-06@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -17045,15 +17078,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -17178,8 +17210,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270806T083000
 DTEND;TZID=America/New_York:20270806T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -17195,14 +17227,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -17275,8 +17306,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270811T083000
 DTEND;TZID=America/New_York:20270811T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -17292,16 +17323,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -17326,8 +17357,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270816T083000
 DTEND;TZID=America/New_York:20270816T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -17344,15 +17375,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -17472,8 +17502,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-07@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -17489,15 +17519,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -17574,8 +17603,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20270903T083000
 DTEND;TZID=America/New_York:20270903T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -17591,14 +17620,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -17767,8 +17795,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20270914T083000
 DTEND;TZID=America/New_York:20270914T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -17784,16 +17812,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -17818,8 +17846,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-09-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112610
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112611
 DTSTART;TZID=America/New_York:20270915T140000
 DTEND;TZID=America/New_York:20270915T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -17913,8 +17941,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20270916T083000
 DTEND;TZID=America/New_York:20270916T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -17931,15 +17959,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -18105,8 +18132,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-08@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -18122,15 +18149,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -18252,8 +18278,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271008T083000
 DTEND;TZID=America/New_York:20271008T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -18269,14 +18295,13 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  \n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数
  据源不提供市场一致预期\n\n📌 前值：\n非农就业变动：
  免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n失业率：本次自动获取失败\n平均时薪同比：免
- 费数据源尚未提供本统计期数值（源端最新数据期 2026-11
- -01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）\nh
- ttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源：\
- n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/empsit.t
- oc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_release/
- empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对至
-  2026-11-22；后续以官方最新公告为准。
+ -11-01）\n失业率：本次自动获取失败\n平均时薪同比：本
+ 次自动获取失败\n数据来源：美国劳工统计局（BLS，经 FR
+ ED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️
+  官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news
+ .release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sched
+ ule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日
+ 程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -18300,8 +18325,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -18317,16 +18342,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -18400,8 +18425,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271015T083000
 DTEND;TZID=America/New_York:20271015T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -18418,15 +18443,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -18501,8 +18525,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-09@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -18518,15 +18542,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -18838,8 +18861,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271105T083000
 DTEND;TZID=America/New_York:20271105T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -18856,13 +18879,12 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
  ：免费数据源尚未提供本统计期数值（源端最新数据期 2
  026-11-01）\n失业率：本次自动获取失败\n平均时薪同比：
- 免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）
- \nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/emps
- it.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_rele
- ase/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对
- 至 2026-11-22；后续以官方最新公告为准。
+ 本次自动获取失败\n数据来源：美国劳工统计局（BLS，经
+  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
+ ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
+ ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
+ hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
+  日程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -18886,8 +18908,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -18903,16 +18925,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -18986,8 +19008,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271116T083000
 DTEND;TZID=America/New_York:20271116T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -19004,15 +19026,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -19038,8 +19059,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-fomc-2027-11-decision@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112539
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112540
 DTSTART;TZID=America/New_York:20271117T140000
 DTEND;TZID=America/New_York:20271117T143000
 SUMMARY:🇺🇸 FOMC 利率决议（⭐⭐⭐ 高影响）
@@ -19182,8 +19203,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-10@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -19199,15 +19220,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
@@ -19284,8 +19304,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-nfp-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112509
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112510
 DTSTART;TZID=America/New_York:20271203T083000
 DTEND;TZID=America/New_York:20271203T090000
 SUMMARY:🇺🇸 美国非农就业报告（NFP）（⭐⭐⭐ 高影响）
@@ -19302,13 +19322,12 @@ DESCRIPTION:🇺🇸 美国非农就业报告（NFP）\n⭐⭐⭐ 高影响
  数据源不提供市场一致预期\n\n📌 前值：\n非农就业变动
  ：免费数据源尚未提供本统计期数值（源端最新数据期 2
  026-11-01）\n失业率：本次自动获取失败\n平均时薪同比：
- 免费数据源尚未提供本统计期数值（源端最新数据期 2026
- -11-01）\n数据来源：美国劳工统计局（BLS，经 FRED 获取）
- \nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/news.release/emps
- it.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/schedule/news_rele
- ase/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027 日程，已核对
- 至 2026-11-22；后续以官方最新公告为准。
+ 本次自动获取失败\n数据来源：美国劳工统计局（BLS，经
+  FRED 获取）\nhttps://www.bls.gov/news.release/empsit.toc.htm\n\n🏛
+ ️ 官方来源：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/n
+ ews.release/empsit.toc.htm\n\n🔗 官方日程：\nhttps://www.bls.gov/sc
+ hedule/news_release/empsit.htm\n\n📋 日程状态：\nBLS 官方 2027
+  日程，已核对至 2026-11-22；后续以官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/news.release/empsit.toc.htm
 CATEGORIES:就业,美国,高影响
@@ -19377,8 +19396,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112511
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112512
 DTSTART;TZID=America/New_York:20271210T083000
 DTEND;TZID=America/New_York:20271210T090000
 SUMMARY:🇺🇸 美国 CPI（消费者物价指数）（⭐⭐⭐ 高影
@@ -19394,16 +19413,16 @@ DESCRIPTION:🇺🇸 美国 CPI（消费者物价指数）\n⭐⭐⭐ 高
  ｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\
  n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\
  n\n🔮 预测值：\n官方数据源不提供市场一致预期\n\n📌
-  前值：\nCPI 同比：本次自动获取失败\nCPI 环比（季调）
- ：本次自动获取失败\n核心 CPI 同比：免费数据源尚未提
- 供本统计期数值（源端最新数据期 2026-11-01）\n核心 CPI
-  环比（季调）：免费数据源尚未提供本统计期数值（源
- 端最新数据期 2026-11-01）\n数据来源：美国劳工统计局（B
- LS，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源
- ：\n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官
- 方日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋
-  日程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后
- 续以官方最新公告为准。
+  前值：\nCPI 同比：免费数据源尚未提供本统计期数值（
+ 源端最新数据期 2026-11-01）\nCPI 环比（季调）：免费数据
+ 源尚未提供本统计期数值（源端最新数据期 2026-11-01）\n
+ 核心 CPI 同比：本次自动获取失败\n核心 CPI 环比（季调
+ ）：本次自动获取失败\n数据来源：美国劳工统计局（BLS
+ ，经 FRED 获取）\nhttps://www.bls.gov/cpi/\n\n🏛️ 官方来源：
+ \n美国劳工统计局（BLS）\nhttps://www.bls.gov/cpi/\n\n🔗 官方
+ 日程：\nhttps://www.bls.gov/schedule/news_release/cpi.htm\n\n📋 日
+ 程状态：\nBLS 官方 2027 日程，已核对至 2026-11-22；后续以
+ 官方最新公告为准。
 LOCATION:美国劳工统计局（线上发布）
 URL:https://www.bls.gov/cpi/
 CATEGORIES:通胀,美国,高影响
@@ -19477,8 +19496,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-sales-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261220T213150Z
-SEQUENCE:2026112507
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112508
 DTSTART;TZID=America/New_York:20271215T083000
 DTEND;TZID=America/New_York:20271215T090000
 SUMMARY:🇺🇸 美国零售销售（零售与餐饮服务先行值）（
@@ -19495,15 +19514,14 @@ DESCRIPTION:🇺🇸 美国零售销售（零售与餐饮服务先行值）
  债收益率　↗｜↘\n🥇 贵金属｜黄金　↗｜↘\n📊 股票
  ｜美股　↗｜↘\n₿ 加密资产｜Bitcoin　↗｜↘\n\n🔮 预
  测值：\n官方数据源不提供市场一致预期\n\n📌 前值：\n
- 零售销售环比（季调）：免费数据源尚未提供本统计期
- 数值（源端最新数据期 2026-11-01）\n零售销售同比：免费
- 数据源尚未提供本统计期数值（源端最新数据期 2026-11-01
- ）\n数据来源：美国人口普查局（Census，经 FRED 获取）\nh
- ttps://www.census.gov/retail/index.html\n\n🏛️ 官方来源：\n美国
- 人口普查局（Census）\nhttps://www.census.gov/retail/index.html\n\n
- 🔗 官方日程：\nhttps://www.census.gov/economic-indicators/calendar-
- listview.html\n\n📋 日程状态：\nCensus 官方 2027 日程，已核
- 对至 2026-11-17；后续以官方最新公告为准。
+ 零售销售环比（季调）：本次自动获取失败\n零售销售同
+ 比：本次自动获取失败\n数据来源：美国人口普查局（Cen
+ sus，经 FRED 获取）\nhttps://www.census.gov/retail/index.html\n\n🏛
+ ️ 官方来源：\n美国人口普查局（Census）\nhttps://www.census
+ .gov/retail/index.html\n\n🔗 官方日程：\nhttps://www.census.gov/eco
+ nomic-indicators/calendar-listview.html\n\n📋 日程状态：\nCensus
+  官方 2027 日程，已核对至 2026-11-17；后续以官方最新公
+ 告为准。
 LOCATION:美国人口普查局（线上发布）
 URL:https://www.census.gov/retail/index.html
 CATEGORIES:经济增长,美国,高影响
@@ -19765,8 +19783,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-11@economic-calendar-pro
 DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261221T053040Z
-SEQUENCE:2026112512
+LAST-MODIFIED:20261221T150439Z
+SEQUENCE:2026112513
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T090000
 SUMMARY:🇺🇸 美国 PCE 物价指数（个人收入与支出报告）
@@ -19782,15 +19800,14 @@ DESCRIPTION:🇺🇸 美国 PCE 物价指数（个人收入与支出报告
  黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜B
  itcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一
  致预期\n\n📌 前值：\nPCE 物价指数同比：本次自动获取
- 失败\n核心 PCE 同比：免费数据源尚未提供本统计期数值
- （源端最新数据期 2026-10-01）\n核心 PCE 环比：免费数据
- 源尚未提供本统计期数值（源端最新数据期 2026-10-01）\n
- 数据来源：美国经济分析局（BEA，经 FRED 获取）\nhttps://w
- ww.bea.gov/data/personal-consumption-expenditures-price-index\n\n🏛️
-  官方来源：\n美国经济分析局（BEA）\nhttps://www.bea.gov/data
- /personal-consumption-expenditures-price-index\n\n🔗 官方日程：\nht
- tps://www.bea.gov/news/schedule/full\n\n📋 日程状态：\n依据 BEA 2
- 027 新闻发布日程整理；日期仍应以 BEA 最新日程为准。
+ 失败\n核心 PCE 同比：本次自动获取失败\n核心 PCE 环比：
+ 本次自动获取失败\n数据来源：美国经济分析局（BEA，经
+  FRED 获取）\nhttps://www.bea.gov/data/personal-consumption-expenditure
+ s-price-index\n\n🏛️ 官方来源：\n美国经济分析局（BEA）\n
+ https://www.bea.gov/data/personal-consumption-expenditures-price-index\n\n
+ 🔗 官方日程：\nhttps://www.bea.gov/news/schedule/full\n\n📋 日
+ 程状态：\n依据 BEA 2027 新闻发布日程整理；日期仍应以 B
+ EA 最新日程为准。
 LOCATION:美国经济分析局（线上发布）
 URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 CATEGORIES:通胀,美国,高影响
