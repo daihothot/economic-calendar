@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 171,
-  "updatedAt": "2026-12-22T13:55:04.697Z",
+  "revision": 172,
+  "updatedAt": "2026-12-23T13:40:42.164Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -1549,8 +1549,8 @@
       }
     },
     "eu-ecb-2026-12-decision": {
-      "revision": 76,
-      "updatedAt": "2026-12-17T21:59:57.473Z",
+      "revision": 77,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1560,11 +1560,11 @@
       "actual": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       },
@@ -1603,8 +1603,8 @@
       }
     },
     "eu-ecb-2027-02-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1622,11 +1622,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1654,8 +1654,8 @@
       }
     },
     "eu-ecb-2027-03-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1673,11 +1673,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1705,8 +1705,8 @@
       }
     },
     "eu-ecb-2027-04-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1724,11 +1724,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1756,8 +1756,8 @@
       }
     },
     "eu-ecb-2027-06-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1775,11 +1775,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1807,8 +1807,8 @@
       }
     },
     "eu-ecb-2027-07-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1826,11 +1826,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1858,8 +1858,8 @@
       }
     },
     "eu-ecb-2027-09-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1877,11 +1877,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1909,8 +1909,8 @@
       }
     },
     "eu-ecb-2027-10-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1928,11 +1928,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -1960,8 +1960,8 @@
       }
     },
     "eu-ecb-2027-12-decision": {
-      "revision": 83,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 84,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -1979,11 +1979,11 @@
       "previous": {
         "status": "available",
         "lines": [
-          "存款机制利率：2.50%",
-          "主要再融资操作利率：2.65%",
-          "边际贷款机制利率：2.90%"
+          "存款机制利率：2.75%",
+          "主要再融资操作利率：2.90%",
+          "边际贷款机制利率：3.15%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "欧洲中央银行（ECB，经 FRED 获取）",
         "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
       }
@@ -6297,8 +6297,8 @@
       }
     },
     "us-fomc-2027-01-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6319,7 +6319,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6369,8 +6369,8 @@
       }
     },
     "us-fomc-2027-03-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6391,7 +6391,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6441,8 +6441,8 @@
       }
     },
     "us-fomc-2027-04-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6463,7 +6463,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6513,8 +6513,8 @@
       }
     },
     "us-fomc-2027-06-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6535,7 +6535,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6585,8 +6585,8 @@
       }
     },
     "us-fomc-2027-07-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6607,7 +6607,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6657,8 +6657,8 @@
       }
     },
     "us-fomc-2027-09-decision": {
-      "revision": 112,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 113,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6679,7 +6679,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -6729,8 +6729,8 @@
       }
     },
     "us-fomc-2027-11-decision": {
-      "revision": 41,
-      "updatedAt": "2026-12-22T13:55:04.697Z",
+      "revision": 42,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -6751,7 +6751,7 @@
           "联邦基金目标区间下限：4.00%",
           "联邦基金目标区间上限：4.25%"
         ],
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "sourceName": "美国联邦储备委员会（经 FRED 获取）",
         "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
       }
@@ -7109,8 +7109,8 @@
       }
     },
     "us-gdp-2026-q3-third": {
-      "revision": 9,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 10,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -7118,10 +7118,11 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "available",
         "lines": [
-          "等待官方公布"
+          "实际 GDP 环比年化（当前官方修订值）：+4.3%"
         ],
+        "asOf": "2026-07-01",
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
       },
@@ -9172,8 +9173,8 @@
       }
     },
     "us-pce-2026-11": {
-      "revision": 16,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 17,
+      "updatedAt": "2026-12-23T13:40:42.164Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9181,7 +9182,7 @@
         ]
       },
       "actual": {
-        "status": "pending",
+        "status": "unavailable",
         "lines": [
           "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
           "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
