@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 172,
-  "updatedAt": "2026-12-23T13:40:42.164Z",
+  "revision": 173,
+  "updatedAt": "2026-12-23T22:52:47.972Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -9077,8 +9077,8 @@
       }
     },
     "us-pce-2026-08": {
-      "revision": 6,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 7,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9089,7 +9089,7 @@
         "status": "available",
         "lines": [
           "PCE 物价指数同比：3.5%",
-          "核心 PCE 同比：3.0%",
+          "核心 PCE 同比：3.1%",
           "核心 PCE 环比：0.3%"
         ],
         "asOf": "2026-08-01",
@@ -9109,8 +9109,8 @@
       }
     },
     "us-pce-2026-09": {
-      "revision": 5,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 6,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9121,8 +9121,8 @@
         "status": "available",
         "lines": [
           "PCE 物价指数同比：3.7%",
-          "核心 PCE 同比：3.1%",
-          "核心 PCE 环比：0.3%"
+          "核心 PCE 同比：3.2%",
+          "核心 PCE 环比：0.4%"
         ],
         "asOf": "2026-09-01",
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
@@ -9132,7 +9132,7 @@
         "status": "available",
         "lines": [
           "PCE 物价指数同比：3.5%",
-          "核心 PCE 同比：3.0%",
+          "核心 PCE 同比：3.1%",
           "核心 PCE 环比：0.3%"
         ],
         "asOf": "2026-08-01",
@@ -9141,8 +9141,8 @@
       }
     },
     "us-pce-2026-10": {
-      "revision": 5,
-      "updatedAt": "2026-11-25T21:38:13.128Z",
+      "revision": 6,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9152,7 +9152,7 @@
       "actual": {
         "status": "available",
         "lines": [
-          "PCE 物价指数同比：3.8%",
+          "PCE 物价指数同比：3.9%",
           "核心 PCE 同比：3.3%",
           "核心 PCE 环比：0.3%"
         ],
@@ -9164,8 +9164,8 @@
         "status": "available",
         "lines": [
           "PCE 物价指数同比：3.7%",
-          "核心 PCE 同比：3.1%",
-          "核心 PCE 环比：0.3%"
+          "核心 PCE 同比：3.2%",
+          "核心 PCE 环比：0.4%"
         ],
         "asOf": "2026-09-01",
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
@@ -9173,8 +9173,8 @@
       }
     },
     "us-pce-2026-11": {
-      "revision": 17,
-      "updatedAt": "2026-12-23T13:40:42.164Z",
+      "revision": 18,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9182,19 +9182,20 @@
         ]
       },
       "actual": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：3.8%",
+          "核心 PCE 同比：3.4%",
+          "核心 PCE 环比：0.2%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       },
       "previous": {
         "status": "available",
         "lines": [
-          "PCE 物价指数同比：3.8%",
+          "PCE 物价指数同比：3.9%",
           "核心 PCE 同比：3.3%",
           "核心 PCE 环比：0.3%"
         ],
@@ -9204,8 +9205,8 @@
       }
     },
     "us-pce-2026-12": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9215,27 +9216,28 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       },
       "previous": {
-        "status": "unavailable",
+        "status": "available",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：3.8%",
+          "核心 PCE 同比：3.4%",
+          "核心 PCE 环比：0.2%"
         ],
+        "asOf": "2026-11-01",
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-01": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9245,9 +9247,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9255,17 +9257,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-02": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9275,9 +9277,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9285,17 +9287,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-03": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9305,9 +9307,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9315,17 +9317,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-04": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9335,9 +9337,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9345,17 +9347,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-05": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9365,9 +9367,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9375,17 +9377,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-06": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9395,9 +9397,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9405,17 +9407,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-07": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9425,9 +9427,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9435,17 +9437,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-08": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9455,9 +9457,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9465,17 +9467,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-09": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9485,9 +9487,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9495,17 +9497,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-10": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9515,9 +9517,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9525,17 +9527,17 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
       }
     },
     "us-pce-2027-11": {
-      "revision": 13,
-      "updatedAt": "2026-12-22T00:29:09.419Z",
+      "revision": 14,
+      "updatedAt": "2026-12-23T22:52:47.972Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -9545,9 +9547,9 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
@@ -9555,9 +9557,9 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）",
-          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-10-01）"
+          "PCE 物价指数同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 同比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）",
+          "核心 PCE 环比：免费数据源尚未提供本统计期数值（源端最新数据期 2026-11-01）"
         ],
         "sourceName": "美国经济分析局（BEA，经 FRED 获取）",
         "sourceUrl": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"

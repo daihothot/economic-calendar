@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-11-25",
-  "sourceSha256": "a967476c2c8f71b5b67e5ae0065d25d9515ea6463f88bd97ee2b040bb5b6f345",
+  "sourceSha256": "43291e015908bc091d7fc1ed5b9077cd2f67288d08e974952d31616d5478fcf4",
   "sourceFiles": [
     "events-2026.json",
     "events-2027.json",
@@ -17,13 +17,13 @@
       "fileName": "economic-calendar-pro.ics",
       "name": "全球高影响财经日历 Pro",
       "eventCount": 397,
-      "sha256": "1bea82f8cbaceeb6b70a34d2af310327805b9f91e4b26797a0f9dfba379b6eed"
+      "sha256": "c04b1e934edb9d2314de8b47843490326146f4e60dcc2785f10798d1a56d3177"
     },
     {
       "fileName": "feeds/us.ics",
       "name": "美国高影响财经日历 Pro",
       "eventCount": 218,
-      "sha256": "63e0b2cd13b0cfe2ece28a30455c809b3314ff962a7498b0b299dbc5076f5e6d"
+      "sha256": "2fcbc9c089b7a2697487f4f8127fbb1ad400fbced83db2f059efd95b3e39d8b7"
     },
     {
       "fileName": "feeds/eurozone.ics",
@@ -53,7 +53,7 @@
       "fileName": "feeds/inflation.ics",
       "name": "通胀事件 Pro",
       "eventCount": 124,
-      "sha256": "e82ae9fd1c45c7ac849cde8319c23e6defca4c82961394186f2b6a042047d4cc"
+      "sha256": "4f8723dc6002261e61f327702e66ce785ca01e453afbe3a7a285c1a8662b542a"
     },
     {
       "fileName": "feeds/growth.ics",
@@ -77,13 +77,13 @@
       "fileName": "2026_中文财经日历_全球高影响_Pro.ics",
       "name": "2026 中文财经日历（全球高影响 Pro）",
       "eventCount": 249,
-      "sha256": "2e3c2bcad48d6326f47ad61547f69e2b3a181e99e24b9fbee26dc73df2aa4095"
+      "sha256": "2175d0c99780470cf612bbcf446f7bc84f36df31076308af46fabc21b49e2a16"
     },
     {
       "fileName": "2026_中文财经日历_US_高影响_Pro.ics",
       "name": "2026 中文财经日历（美国高影响 Pro）",
       "eventCount": 125,
-      "sha256": "6638f17210a38765743784712b35dce3d6584433faf2699feb7a3c2dea4be060"
+      "sha256": "cbc516afe3c2a0c4c2e9539ada608def8d4bf5abd6b530a455a7289b1a0a5424"
     }
   ]
 }
