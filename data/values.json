@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 175,
-  "updatedAt": "2026-12-25T13:39:27.991Z",
+  "revision": 176,
+  "updatedAt": "2026-12-25T22:49:41.918Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -4430,8 +4430,8 @@
       }
     },
     "jp-gdp-2025-q4-first": {
-      "revision": 14,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 15,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4441,7 +4441,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4449,15 +4449,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2025-q4-second": {
-      "revision": 14,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 15,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4467,7 +4467,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4475,15 +4475,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q1-first": {
-      "revision": 14,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 15,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4493,7 +4493,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4501,15 +4501,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q1-second": {
-      "revision": 14,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 15,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4519,7 +4519,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4527,15 +4527,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q2-first": {
-      "revision": 15,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 16,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4545,7 +4545,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4553,15 +4553,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q2-second": {
-      "revision": 15,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 16,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4571,7 +4571,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4579,15 +4579,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q3-first": {
-      "revision": 15,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 16,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4597,7 +4597,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4605,15 +4605,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q3-second": {
-      "revision": 15,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 16,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4623,7 +4623,7 @@
       "actual": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4631,15 +4631,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q4-first": {
-      "revision": 8,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 9,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4649,7 +4649,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4657,15 +4657,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2026-q4-second": {
-      "revision": 8,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 9,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4675,7 +4675,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4683,15 +4683,15 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
       }
     },
     "jp-gdp-2027-q1-second": {
-      "revision": 8,
-      "updatedAt": "2026-12-25T13:39:27.991Z",
+      "revision": 9,
+      "updatedAt": "2026-12-25T22:49:41.918Z",
       "forecast": {
         "status": "unavailable",
         "lines": [
@@ -4701,7 +4701,7 @@
       "actual": {
         "status": "pending",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
@@ -4709,7 +4709,7 @@
       "previous": {
         "status": "unavailable",
         "lines": [
-          "实际 GDP 环比年化（当前官方修订值）：本次自动获取失败"
+          "实际 GDP 环比年化（当前官方修订值）：免费数据源尚未提供本统计期数值（源端最新数据期 2025-04-01）"
         ],
         "sourceName": "日本内阁府经济社会综合研究所（ESRI，经 DBnomics 获取）",
         "sourceUrl": "https://www.esri.cao.go.jp/en/sna/menu.html"
