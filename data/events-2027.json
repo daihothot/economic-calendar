@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "year": 2027,
-  "verifiedAt": "2026-11-25",
-  "revision": 2026112501,
+  "verifiedAt": "2026-12-16",
+  "revision": 2026121601,
   "coverageStatus": "partial",
   "series": [
     {
@@ -311,6 +311,56 @@
       "scheduleStatus": "依据日本银行统计数据发布日程整理；目前仅公布至 2027 年 4 月 1 日（3 月调查），余下季度待官方滚动公布后补入。",
       "entries": [
         { "id": "jp-tankan-2027-03", "date": "2027-04-01", "period": "2027年3月调查" }
+      ]
+    },
+    {
+      "type": "us-ism-manufacturing",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "scheduleStatus": "ISM 官方 2027 Report Release Date Calendar，已核对至 2026-12-15。",
+      "entries": [
+        { "id": "us-ism-manufacturing-2026-12", "date": "2027-01-05", "period": "2026年12月", "note": "因新年假期安排，ISM 官方日历将本次发布调整至 1 月 5 日。" },
+        { "id": "us-ism-manufacturing-2027-01", "date": "2027-02-01", "period": "2027年1月" },
+        { "id": "us-ism-manufacturing-2027-02", "date": "2027-03-01", "period": "2027年2月" },
+        { "id": "us-ism-manufacturing-2027-03", "date": "2027-04-01", "period": "2027年3月" },
+        { "id": "us-ism-manufacturing-2027-04", "date": "2027-05-03", "period": "2027年4月" },
+        { "id": "us-ism-manufacturing-2027-05", "date": "2027-06-01", "period": "2027年5月" },
+        { "id": "us-ism-manufacturing-2027-06", "date": "2027-07-01", "period": "2027年6月" },
+        { "id": "us-ism-manufacturing-2027-07", "date": "2027-08-02", "period": "2027年7月" },
+        { "id": "us-ism-manufacturing-2027-08", "date": "2027-09-01", "period": "2027年8月" },
+        { "id": "us-ism-manufacturing-2027-09", "date": "2027-10-01", "period": "2027年9月" },
+        { "id": "us-ism-manufacturing-2027-10", "date": "2027-11-01", "period": "2027年10月" },
+        { "id": "us-ism-manufacturing-2027-11", "date": "2027-12-01", "period": "2027年11月" }
+      ]
+    },
+    {
+      "type": "us-ism-services",
+      "time": "10:00",
+      "timezone": "America/New_York",
+      "scheduleStatus": "ISM 官方 2027 Report Release Date Calendar，已核对至 2026-12-15。",
+      "entries": [
+        { "id": "us-ism-services-2026-12", "date": "2027-01-07", "period": "2026年12月" },
+        { "id": "us-ism-services-2027-01", "date": "2027-02-03", "period": "2027年1月" },
+        { "id": "us-ism-services-2027-02", "date": "2027-03-03", "period": "2027年2月" },
+        { "id": "us-ism-services-2027-03", "date": "2027-04-05", "period": "2027年3月" },
+        { "id": "us-ism-services-2027-04", "date": "2027-05-05", "period": "2027年4月" },
+        { "id": "us-ism-services-2027-05", "date": "2027-06-03", "period": "2027年5月" },
+        { "id": "us-ism-services-2027-06", "date": "2027-07-06", "period": "2027年6月" },
+        { "id": "us-ism-services-2027-07", "date": "2027-08-04", "period": "2027年7月" },
+        { "id": "us-ism-services-2027-08", "date": "2027-09-03", "period": "2027年8月" },
+        { "id": "us-ism-services-2027-09", "date": "2027-10-05", "period": "2027年9月" },
+        { "id": "us-ism-services-2027-10", "date": "2027-11-03", "period": "2027年10月" },
+        { "id": "us-ism-services-2027-11", "date": "2027-12-03", "period": "2027年11月" }
+      ]
+    },
+    {
+      "type": "us-fed-president-speech",
+      "time": "12:00",
+      "timezone": "America/New_York",
+      "verifiedAt": "2026-12-16",
+      "scheduleStatus": "活动主办方公开日程（2027 Midwest Economic Forecast Forum），已核对至 2026-12-16；行长讲话日程通常提前数日公布，后续场次滚动补充。",
+      "entries": [
+        { "id": "us-fed-president-speech-2027-01-13-goolsbee", "date": "2027-01-13", "time": "11:00", "title": "古尔斯比（芝加哥联储主席）讲话", "period": "芝加哥联储主席古尔斯比讲话", "note": "2027 Midwest Economic Forecast Forum 线上经济讨论并答问，美中时间 10:00–10:45（美东 11:00）。古尔斯比为 2027 年 FOMC 票委；1 月 26–27 日会议前、静默期开始前的公开表态。主办方活动页 2026-12-16 核对。" }
       ]
     }
   ]

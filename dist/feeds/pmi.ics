@@ -70,9 +70,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2025-12@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260105T100000
 DTEND;TZID=America/New_York:20260105T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -119,9 +119,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2025-12@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260107T100000
 DTEND;TZID=America/New_York:20260107T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -168,9 +168,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-01@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260123T100000
 DTEND;TZID=Europe/Brussels:20260123T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -217,9 +217,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-01@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Asia/Shanghai:20260131T093000
 DTEND;TZID=Asia/Shanghai:20260131T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -270,9 +270,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-01@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260202T100000
 DTEND;TZID=America/New_York:20260202T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -318,9 +318,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-01@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260204T100000
 DTEND;TZID=America/New_York:20260204T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -366,9 +366,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-02@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260220T100000
 DTEND;TZID=Europe/Brussels:20260220T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -415,9 +415,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-02@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260302T100000
 DTEND;TZID=America/New_York:20260302T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -463,9 +463,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-02@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Asia/Shanghai:20260304T093000
 DTEND;TZID=Asia/Shanghai:20260304T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -517,9 +517,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-02@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260304T100000
 DTEND;TZID=America/New_York:20260304T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -565,9 +565,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-03@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260324T100000
 DTEND;TZID=Europe/Brussels:20260324T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -614,9 +614,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-03@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20260331T093000
 DTEND;TZID=Asia/Shanghai:20260331T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -664,9 +664,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tankan-2026-03@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Asia/Tokyo:20260401T085000
 DTEND;TZID=Asia/Tokyo:20260401T092000
 SUMMARY:🇯🇵 日本央行短观调查（Tankan）（⭐⭐⭐ 高影响
@@ -712,9 +712,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-03@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260401T100000
 DTEND;TZID=America/New_York:20260401T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -760,9 +760,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-03@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260406T100000
 DTEND;TZID=America/New_York:20260406T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -809,9 +809,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-04@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260423T100000
 DTEND;TZID=Europe/Brussels:20260423T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -858,9 +858,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-04@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20260430T093000
 DTEND;TZID=Asia/Shanghai:20260430T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -910,9 +910,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-04@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260501T100000
 DTEND;TZID=America/New_York:20260501T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -958,9 +958,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-04@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260505T100000
 DTEND;TZID=America/New_York:20260505T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -1006,9 +1006,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-05@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260521T100000
 DTEND;TZID=Europe/Brussels:20260521T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -1055,9 +1055,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-05@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20260531T093000
 DTEND;TZID=Asia/Shanghai:20260531T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1107,9 +1107,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-05@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260601T100000
 DTEND;TZID=America/New_York:20260601T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -1155,9 +1155,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-05@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260603T100000
 DTEND;TZID=America/New_York:20260603T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -1203,9 +1203,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-06@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260623T100000
 DTEND;TZID=Europe/Brussels:20260623T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -1252,9 +1252,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-06@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20260630T093000
 DTEND;TZID=Asia/Shanghai:20260630T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1304,9 +1304,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tankan-2026-06@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Asia/Tokyo:20260701T085000
 DTEND;TZID=Asia/Tokyo:20260701T092000
 SUMMARY:🇯🇵 日本央行短观调查（Tankan）（⭐⭐⭐ 高影响
@@ -1352,9 +1352,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-06@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260701T100000
 DTEND;TZID=America/New_York:20260701T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -1400,9 +1400,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-06@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260706T100000
 DTEND;TZID=America/New_York:20260706T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -1450,9 +1450,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-07@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=Europe/Brussels:20260724T100000
 DTEND;TZID=Europe/Brussels:20260724T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -1499,9 +1499,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-07@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20260731T093000
 DTEND;TZID=Asia/Shanghai:20260731T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1551,9 +1551,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-07@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260803T100000
 DTEND;TZID=America/New_York:20260803T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -1599,9 +1599,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-07@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112304
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120602
 DTSTART;TZID=America/New_York:20260805T100000
 DTEND;TZID=America/New_York:20260805T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -1647,9 +1647,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-08@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=Europe/Brussels:20260821T100000
 DTEND;TZID=Europe/Brussels:20260821T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -1696,9 +1696,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-08@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112319
+SEQUENCE:2026120617
 DTSTART;TZID=Asia/Shanghai:20260831T093000
 DTEND;TZID=Asia/Shanghai:20260831T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1748,9 +1748,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-08@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20260901T100000
 DTEND;TZID=America/New_York:20260901T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -1796,9 +1796,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-08@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20260903T100000
 DTEND;TZID=America/New_York:20260903T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -1844,9 +1844,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-09@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=Europe/Brussels:20260923T100000
 DTEND;TZID=Europe/Brussels:20260923T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -1893,9 +1893,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-09@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112319
+SEQUENCE:2026120617
 DTSTART;TZID=Asia/Shanghai:20260930T093000
 DTEND;TZID=Asia/Shanghai:20260930T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -1945,9 +1945,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tankan-2026-09@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=Asia/Tokyo:20261001T085000
 DTEND;TZID=Asia/Tokyo:20261001T092000
 SUMMARY:🇯🇵 日本央行短观调查（Tankan）（⭐⭐⭐ 高影响
@@ -1993,9 +1993,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-09@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261001T100000
 DTEND;TZID=America/New_York:20261001T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2041,9 +2041,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-09@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261005T100000
 DTEND;TZID=America/New_York:20261005T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2089,9 +2089,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-10@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=Europe/Brussels:20261023T100000
 DTEND;TZID=Europe/Brussels:20261023T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -2138,9 +2138,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-10@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112319
+SEQUENCE:2026120617
 DTSTART;TZID=Asia/Shanghai:20261031T093000
 DTEND;TZID=Asia/Shanghai:20261031T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2190,9 +2190,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-10@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261102T100000
 DTEND;TZID=America/New_York:20261102T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2238,9 +2238,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-10@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261104T100000
 DTEND;TZID=America/New_York:20261104T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2286,9 +2286,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-11@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261123T000000Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=Europe/Brussels:20261123T100000
 DTEND;TZID=Europe/Brussels:20261123T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -2335,9 +2335,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-11@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20261130T093000
 DTEND;TZID=Asia/Shanghai:20261130T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2387,9 +2387,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-11@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261202T021414Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261201T100000
 DTEND;TZID=America/New_York:20261201T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2435,9 +2435,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-11@economic-calendar-pro
-DTSTAMP:20261123T000000Z
-LAST-MODIFIED:20261204T075217Z
-SEQUENCE:2026112305
+DTSTAMP:20261206T000000Z
+LAST-MODIFIED:20261206T000000Z
+SEQUENCE:2026120603
 DTSTART;TZID=America/New_York:20261203T100000
 DTEND;TZID=America/New_York:20261203T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2483,9 +2483,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tankan-2026-12@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261214T074823Z
-SEQUENCE:2026112305
+SEQUENCE:2026120603
 DTSTART;TZID=Asia/Tokyo:20261214T085000
 DTEND;TZID=Asia/Tokyo:20261214T092000
 SUMMARY:🇯🇵 日本央行短观调查（Tankan）（⭐⭐⭐ 高影响
@@ -2531,9 +2531,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hcob-pmi-flash-2026-12@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261216T170842Z
-SEQUENCE:2026112305
+SEQUENCE:2026120603
 DTSTART;TZID=Europe/Brussels:20261216T100000
 DTEND;TZID=Europe/Brussels:20261216T103000
 SUMMARY:🇪🇺 欧元区 HCOB 综合 PMI 初值（⭐⭐⭐ 高影响）
@@ -2580,9 +2580,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-official-pmi-2026-12@economic-calendar-pro
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261206T000000Z
 LAST-MODIFIED:20261221T150439Z
-SEQUENCE:2026112318
+SEQUENCE:2026120616
 DTSTART;TZID=Asia/Shanghai:20261231T093000
 DTEND;TZID=Asia/Shanghai:20261231T100000
 SUMMARY:🇨🇳 中国官方制造业 / 非制造业 PMI（⭐⭐⭐ 高
@@ -2631,10 +2631,282 @@ DESCRIPTION:提醒：1 小时后 🇨🇳 中国官方制造业 / 非制造
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:us-ism-manufacturing-2026-12@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年01月05日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-01-05 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2026年12月\n\n🧭 事件说明：\
+ n调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。\n\n💡 特别说明：\n因
+ 新年假期安排，ISM 官方日历将本次发布调整至 1 月 5 日
+ 。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2026-12@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年01月07日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-01-07 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2026年12月\n\n🧭 事件说明：\
+ n调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-01@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270201T100000
+DTEND;TZID=America/New_York:20270201T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年02月01日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-02-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年1月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-01@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270203T100000
+DTEND;TZID=America/New_York:20270203T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年02月03日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-02-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年1月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-02@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270301T100000
+DTEND;TZID=America/New_York:20270301T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年03月01日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-03-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年2月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-02@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270303T100000
+DTEND;TZID=America/New_York:20270303T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年03月03日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-03-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年2月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jp-tankan-2027-03@economic-calendar-pro
-DTSTAMP:20261125T000000Z
-LAST-MODIFIED:20261125T000000Z
-SEQUENCE:2026112502
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121602
 DTSTART;TZID=Asia/Tokyo:20270401T085000
 DTEND;TZID=Asia/Tokyo:20270401T092000
 SUMMARY:🇯🇵 日本央行短观调查（Tankan）（⭐⭐⭐ 高影响
@@ -2677,6 +2949,816 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:提醒：1 小时后 🇯🇵 日本央行短观调查（Tankan
  ）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-03@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270401T100000
+DTEND;TZID=America/New_York:20270401T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年04月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-04-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年3月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-03@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270405T100000
+DTEND;TZID=America/New_York:20270405T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年04月05日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-04-05 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年3月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-04@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270503T100000
+DTEND;TZID=America/New_York:20270503T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年05月03日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-05-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年4月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-04@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270505T100000
+DTEND;TZID=America/New_York:20270505T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年05月05日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-05-05 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年4月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-05@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270601T100000
+DTEND;TZID=America/New_York:20270601T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年06月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-06-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年5月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-05@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270603T100000
+DTEND;TZID=America/New_York:20270603T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年06月03日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-06-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年5月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-06@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270701T100000
+DTEND;TZID=America/New_York:20270701T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年07月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-07-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年6月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-06@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270706T100000
+DTEND;TZID=America/New_York:20270706T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年07月06日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-07-06 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年6月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-07@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270802T100000
+DTEND;TZID=America/New_York:20270802T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年08月02日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-08-02 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年7月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-07@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270804T100000
+DTEND;TZID=America/New_York:20270804T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年08月04日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-08-04 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年7月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-08@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270901T100000
+DTEND;TZID=America/New_York:20270901T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年09月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-09-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年8月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-08@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20270903T100000
+DTEND;TZID=America/New_York:20270903T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年09月03日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-09-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年8月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-09@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271001T100000
+DTEND;TZID=America/New_York:20271001T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年10月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-10-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年9月\n\n🧭 事件说明：\n
+ 调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-09@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271005T100000
+DTEND;TZID=America/New_York:20271005T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年10月05日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-10-05 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年9月\n\n🧭 事件说明：\n
+ 调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-10@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271101T100000
+DTEND;TZID=America/New_York:20271101T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年11月01日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-11-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年10月\n\n🧭 事件说明：\
+ n调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-10@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271103T100000
+DTEND;TZID=America/New_York:20271103T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年11月03日 22:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-11-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年10月\n\n🧭 事件说明：\
+ n调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-manufacturing-2027-11@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271201T100000
+DTEND;TZID=America/New_York:20271201T103000
+SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年12月01日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-12-01 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年11月\n\n🧭 事件说明：\
+ n调查美国制造业采购与供应管理活动。50 为扩张与收缩
+ 分界，订单、就业和价格分项可提供增长与通胀线索。\n
+ \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
+ \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
+ 金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
+ oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
+ 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
+ 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
+ -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
+ ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
+ ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
+ e Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 制造业 PMI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ism-services-2027-11@economic-calendar-pro
+DTSTAMP:20261216T000000Z
+LAST-MODIFIED:20261216T000000Z
+SEQUENCE:2026121601
+DTSTART;TZID=America/New_York:20271203T100000
+DTEND;TZID=America/New_York:20271203T103000
+SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
+DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
+  公布时间：\n2027年12月03日 23:00（北京时间；日历会自动
+ 转换为你的本地时区）\n原始时区：2027-12-03 10:00（America/
+ New_York）\n\n🗓️ 统计期：\n2027年11月\n\n🧭 事件说明：\
+ n调查美国服务业商业活动。服务业在美国经济中占比较
+ 高，商业活动、就业和价格分项常影响增长与通胀预期
+ 。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
+ ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
+ ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
+ 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
+  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
+ org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
+  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
+ rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
+  Report Release Date Calendar，已核对至 2026-12-15。
+LOCATION:美国供应管理协会（线上发布）
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
+ -pmi-reports/
+CATEGORIES:PMI 与景气调查,美国,高影响
+COLOR:#7627BB
+X-EVENT-COLOR:#7627BB
+STATUS:CONFIRMED
+X-SOURCE-STATUS:OFFICIAL
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:提醒：明天 🇺🇸 美国 ISM 服务业 PMI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:提醒：1 小时后 🇺🇸 美国 ISM 服务业 PMI
 END:VALARM
 END:VEVENT
 END:VCALENDAR

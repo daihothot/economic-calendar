@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "calendarRevision": 2026112302,
+  "calendarRevision": 2026120601,
   "masterColor": "#5F6368",
   "regions": {
     "us": {
@@ -265,6 +265,24 @@
       "sourceUrl": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "scheduleUrl": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "location": "地区联储主席公开讲话（线上直播）",
+      "valueMode": "narrative"
+    },
+    "us-fed-governor-speech": {
+      "region": "us",
+      "category": "central-bank",
+      "title": "美联储理事讲话",
+      "description": "美联储理事会理事（主席除外）的公开讲话。理事均为 FOMC 票委，其对通胀、就业与利率路径的表述会影响市场对政策的预期。讲话日程通常提前数日公布，本日历滚动补充。",
+      "marketFocus": [
+        "💱 外汇｜美元与主要货币对　↗｜↘",
+        "🏛️ 债券｜美国国债收益率　↗｜↘",
+        "🥇 贵金属｜黄金　↗｜↘",
+        "📊 股票｜美股　↗｜↘",
+        "₿ 加密资产｜Bitcoin　↗｜↘"
+      ],
+      "sourceName": "美国联邦储备委员会（Federal Reserve）",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "scheduleUrl": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "location": "美联储理事公开讲话（线上直播）",
       "valueMode": "narrative"
     },
     "us-fomc-minutes": {

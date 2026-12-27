@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "verifiedAt": "2026-11-23",
-  "revision": 2026112303,
+  "verifiedAt": "2026-12-06",
+  "revision": 2026120601,
   "coverageStatus": "complete",
   "series": [
     {
@@ -214,11 +214,26 @@
       "type": "us-fed-president-speech",
       "time": "12:00",
       "timezone": "America/New_York",
-      "verifiedAt": "2026-11-23",
-      "scheduleStatus": "各地区联储官网与公开日程，已核对至 2026-11-23；行长讲话日程通常提前数日公布，后续场次滚动补充。",
+      "verifiedAt": "2026-12-12",
+      "scheduleStatus": "各地区联储官网与公开日程（圣路易斯联储公告、WSJ 周度前瞻、FHLBNY 周度日程交叉核对），已核对至 2026-12-12；行长讲话日程通常提前数日公布，后续场次滚动补充。",
       "entries": [
         { "id": "us-fed-president-speech-2026-11-23-williams", "date": "2026-11-23", "time": "16:00", "title": "威廉姆斯（纽约联储主席）讲话", "period": "纽约联储主席威廉姆斯讲话", "note": "Mount Saint Vincent 大学（布朗克斯）；就经济前景与货币政策发表讲话并答问，纽约联储官网行程公告。FOMC 永久票委；11 月 28 日起进入 12 月会议静默期。" },
-        { "id": "us-fed-president-speech-2026-12-11-goolsbee", "date": "2026-12-11", "time": "09:40", "title": "古尔斯比（芝加哥联储主席）讲话", "period": "芝加哥联储主席古尔斯比讲话", "note": "芝加哥联储第 40 届年度经济展望研讨会主持问答，芝加哥；美中时间 08:40。" }
+        { "id": "us-fed-president-speech-2026-12-11-goolsbee", "date": "2026-12-11", "time": "09:40", "title": "古尔斯比（芝加哥联储主席）讲话", "period": "芝加哥联储主席古尔斯比讲话", "note": "芝加哥联储第 40 届年度经济展望研讨会主持问答，芝加哥；美中时间 08:40。" },
+        { "id": "us-fed-president-speech-2026-12-11-barkin", "date": "2026-12-11", "time": "08:00", "timePrecision": "approximate", "title": "巴尔金（里士满联储主席）讲话", "period": "里士满联储主席巴尔金讲话", "note": "华盛顿特区商会 2026 年会暨主席就职早餐会炉边谈话，华盛顿特区；活动 8:00–11:00 ET，炉边谈话具体时间未公布，按活动开始时间约 8:00 标注。12 月 9 日决议后、静默期结束后的首批联储主席讲话；2027 年 FOMC 票委。" },
+        { "id": "us-fed-president-speech-2026-12-14-musalem", "date": "2026-12-14", "time": "08:10", "timePrecision": "approximate", "title": "穆萨勒姆（圣路易斯联储主席）讲话", "period": "圣路易斯联储主席穆萨勒姆讲话", "note": "CNBC Squawk Box 直播访谈（约 08:10 ET），谈美国经济与货币政策；圣路易斯联储 2026-12-11 公告原定约 08:30 ET，2026-12-13 更新为约 07:10 CT / 08:10 ET。12 月 9 日加息决议后首批联储主席公开表态之一。" },
+        { "id": "us-fed-president-speech-2026-12-15-williams", "date": "2026-12-15", "time": "13:15", "title": "威廉姆斯（纽约联储主席）讲话", "period": "纽约联储主席威廉姆斯讲话", "note": "College of Central Bankers Symposium 主旨讲话，纽约；FOMC 副主席、永久票委。WSJ 周度前瞻与 FHLBNY 周度日程 2026-12-11/12 交叉核对。" }
+      ]
+    },
+    {
+      "type": "us-fed-governor-speech",
+      "time": "14:00",
+      "timezone": "America/New_York",
+      "verifiedAt": "2026-12-11",
+      "scheduleStatus": "美联储理事会官网日历与公开日程（美联储官网 12 月历、WSJ 周度前瞻交叉核对），已核对至 2026-12-11；理事讲话日程通常提前数日公布，后续场次滚动补充。",
+      "entries": [
+        { "id": "us-fed-governor-speech-2026-12-11-waller", "date": "2026-12-11", "time": "14:00", "title": "沃勒（美联储理事）讲话", "period": "美联储理事沃勒讲话", "note": "大西洋理事会跨大西洋地缘经济论坛主旨讲话，迈阿密；主题为美元稳定币与跨境支付体系。12 月 9 日决议后、静默期结束后的首批理事讲话。" },
+        { "id": "us-fed-governor-speech-2026-12-11-cook", "date": "2026-12-11", "time": "14:15", "title": "库克（美联储理事）讲话", "period": "美联储理事库克讲话", "note": "纽约商业经济协会（New York Association for Business Economics）讲话，主题为金融稳定性分析持续改进。12 月 9 日决议后、静默期结束后的首批理事讲话；10 月会议曾投票支持加息。时间 2026-12-08 按美联储官网 12 月历修正为 14:15（原 14:00）。" },
+        { "id": "us-fed-governor-speech-2026-12-16-bowman", "date": "2026-12-16", "time": "09:00", "title": "鲍曼（美联储理事）讲话", "period": "美联储理事鲍曼讲话", "note": "耶鲁 CEO 峰会（Yale CEO Summit）讲话，纽约；主题为货币政策与监管（Monetary Policy and Supervision and Regulation）。鲍曼为监管副主席、FOMC 票委。美联储官网 12 月历 2026-12-11 核对新增。" }
       ]
     },
     {
