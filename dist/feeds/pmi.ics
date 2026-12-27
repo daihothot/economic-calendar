@@ -2633,8 +2633,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2026-12@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2647,15 +2647,18 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。\n\n💡 特别说明：\n因
- 新年假期安排，ISM 官方日历将本次发布调整至 1 月 5 日
- 。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。\n\n💡 特别说明：\n
+ 因新年假期安排，ISM 官方日历将本次发布调整至 1 月 5
+  日。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2680,8 +2683,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2026-12@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2694,13 +2697,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2725,8 +2731,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-01@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270201T100000
 DTEND;TZID=America/New_York:20270201T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2739,13 +2745,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2770,8 +2779,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-01@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270203T100000
 DTEND;TZID=America/New_York:20270203T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2784,13 +2793,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2815,8 +2827,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-02@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270301T100000
 DTEND;TZID=America/New_York:20270301T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2829,13 +2841,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2860,8 +2875,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-02@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270303T100000
 DTEND;TZID=America/New_York:20270303T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -2874,13 +2889,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2954,8 +2972,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-03@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -2968,13 +2986,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -2999,8 +3020,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-03@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270405T100000
 DTEND;TZID=America/New_York:20270405T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3013,13 +3034,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3044,8 +3068,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-04@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270503T100000
 DTEND;TZID=America/New_York:20270503T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3058,13 +3082,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3089,8 +3116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-04@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270505T100000
 DTEND;TZID=America/New_York:20270505T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3103,13 +3130,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3134,8 +3164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-05@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270601T100000
 DTEND;TZID=America/New_York:20270601T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3148,13 +3178,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3179,8 +3212,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-05@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270603T100000
 DTEND;TZID=America/New_York:20270603T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3193,13 +3226,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3224,8 +3260,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-06@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270701T100000
 DTEND;TZID=America/New_York:20270701T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3238,13 +3274,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3269,8 +3308,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-06@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270706T100000
 DTEND;TZID=America/New_York:20270706T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3283,13 +3322,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3314,8 +3356,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-07@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270802T100000
 DTEND;TZID=America/New_York:20270802T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3328,13 +3370,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3359,8 +3404,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-07@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270804T100000
 DTEND;TZID=America/New_York:20270804T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3373,13 +3418,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3404,8 +3452,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-08@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270901T100000
 DTEND;TZID=America/New_York:20270901T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3418,13 +3466,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3449,8 +3500,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-08@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20270903T100000
 DTEND;TZID=America/New_York:20270903T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3463,13 +3514,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3494,8 +3548,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-09@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271001T100000
 DTEND;TZID=America/New_York:20271001T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3508,13 +3562,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3539,8 +3596,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-09@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271005T100000
 DTEND;TZID=America/New_York:20271005T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3553,13 +3610,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3584,8 +3644,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-10@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271101T100000
 DTEND;TZID=America/New_York:20271101T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3598,13 +3658,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3629,8 +3692,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-10@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271103T100000
 DTEND;TZID=America/New_York:20271103T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3643,13 +3706,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3674,8 +3740,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-manufacturing-2027-11@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271201T100000
 DTEND;TZID=America/New_York:20271201T103000
 SUMMARY:🇺🇸 美国 ISM 制造业 PMI（⭐⭐⭐ 高影响）
@@ -3688,13 +3754,16 @@ DESCRIPTION:🇺🇸 美国 ISM 制造业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  \n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗｜↘
  \n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属｜黄
  金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产｜Bitc
- oin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场一致预
- 期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️ 官方来
- 源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply
- -management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程
- ：\nhttps://www.ismworld.org/supply-management-news-and-reports/reports/r
- ob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Releas
- e Date Calendar，已核对至 2026-12-15。
+ oin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市场一致
+ 预期\n\n📌 前值：\nISM PMI 属许可数据，FRED 序列已下架
+ ，免费镜像的制造业数值校验异常，暂不自动填充\n数据
+ 来源：美国供应管理协会（ISM）\nhttps://www.ismworld.org/suppl
+ y-management-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方
+ 来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/sup
+ ply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日
+ 程：\nhttps://www.ismworld.org/supply-management-news-and-reports/report
+ s/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Rel
+ ease Date Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
@@ -3719,8 +3788,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:us-ism-services-2027-11@economic-calendar-pro
 DTSTAMP:20261216T000000Z
-LAST-MODIFIED:20261216T000000Z
-SEQUENCE:2026121601
+LAST-MODIFIED:20261227T221137Z
+SEQUENCE:2026121602
 DTSTART;TZID=America/New_York:20271203T100000
 DTEND;TZID=America/New_York:20271203T103000
 SUMMARY:🇺🇸 美国 ISM 服务业 PMI（⭐⭐⭐ 高影响）
@@ -3733,13 +3802,16 @@ DESCRIPTION:🇺🇸 美国 ISM 服务业 PMI\n⭐⭐⭐ 高影响\n\n⏰
  。\n\n🎯 市场关注：\n💱 外汇｜美元与主要货币对　↗
  ｜↘\n🏛️ 债券｜美国国债收益率　↗｜↘\n🥇 贵金属
  ｜黄金　↗｜↘\n📊 股票｜美股　↗｜↘\n₿ 加密资产
- ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方来源不提供市场
- 一致预期。\n\n📌 前值：\n等待官方数据更新。\n\n🏛️
-  官方来源：\n美国供应管理协会（ISM）\nhttps://www.ismworld.
- org/supply-management-news-and-reports/reports/ism-pmi-reports/\n\n🔗
-  官方日程：\nhttps://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/\n\n📋 日程状态：\nISM 官方 2027
-  Report Release Date Calendar，已核对至 2026-12-15。
+ ｜Bitcoin　↗｜↘\n\n🔮 预测值：\n官方数据源不提供市
+ 场一致预期\n\n📌 前值：\nISM PMI 属许可数据，免费公开
+ 源无法保证及时性和再分发权，暂不自动填充\n数据来源
+ ：美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-mana
+ gement-news-and-reports/reports/ism-pmi-reports/\n\n🏛️ 官方来源
+ ：\n美国供应管理协会（ISM）\nhttps://www.ismworld.org/supply-ma
+ nagement-news-and-reports/reports/ism-pmi-reports/\n\n🔗 官方日程：
+ \nhttps://www.ismworld.org/supply-management-news-and-reports/reports/rob-
+ report-calendar/\n\n📋 日程状态：\nISM 官方 2027 Report Release D
+ ate Calendar，已核对至 2026-12-15。
 LOCATION:美国供应管理协会（线上发布）
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ism
  -pmi-reports/
