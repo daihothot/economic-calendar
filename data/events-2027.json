@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "year": 2027,
-  "verifiedAt": "2026-12-16",
-  "revision": 2026121601,
+  "verifiedAt": "2026-12-29",
+  "revision": 2026122901,
   "coverageStatus": "partial",
   "series": [
     {
@@ -311,6 +311,61 @@
       "scheduleStatus": "依据日本银行统计数据发布日程整理；目前仅公布至 2027 年 4 月 1 日（3 月调查），余下季度待官方滚动公布后补入。",
       "entries": [
         { "id": "jp-tankan-2027-03", "date": "2027-04-01", "period": "2027年3月调查" }
+      ]
+    },
+    {
+      "type": "cn-cpi-ppi",
+      "time": "09:30",
+      "timezone": "Asia/Shanghai",
+      "scheduleUrl": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "scheduleStatus": "国家统计局 2027 年主要统计信息发布日程表（2026-12-28 公布）中的初步计划；官方明确提示日期可能调整。",
+      "entries": [
+        { "id": "cn-cpi-ppi-2026-12", "date": "2027-01-09", "period": "2026年12月" },
+        { "id": "cn-cpi-ppi-2027-01", "date": "2027-02-16", "period": "2027年1月" },
+        { "id": "cn-cpi-ppi-2027-02", "date": "2027-03-10", "period": "2027年2月" },
+        { "id": "cn-cpi-ppi-2027-03", "date": "2027-04-09", "period": "2027年3月" },
+        { "id": "cn-cpi-ppi-2027-04", "date": "2027-05-12", "period": "2027年4月" },
+        { "id": "cn-cpi-ppi-2027-05", "date": "2027-06-09", "period": "2027年5月" },
+        { "id": "cn-cpi-ppi-2027-06", "date": "2027-07-09", "period": "2027年6月" },
+        { "id": "cn-cpi-ppi-2027-07", "date": "2027-08-09", "period": "2027年7月" },
+        { "id": "cn-cpi-ppi-2027-08", "date": "2027-09-09", "period": "2027年8月" },
+        { "id": "cn-cpi-ppi-2027-09", "date": "2027-10-14", "period": "2027年9月" },
+        { "id": "cn-cpi-ppi-2027-10", "date": "2027-11-10", "period": "2027年10月" },
+        { "id": "cn-cpi-ppi-2027-11", "date": "2027-12-09", "period": "2027年11月" }
+      ]
+    },
+    {
+      "type": "cn-official-pmi",
+      "time": "09:30",
+      "timezone": "Asia/Shanghai",
+      "scheduleUrl": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "scheduleStatus": "国家统计局 2027 年主要统计信息发布日程表（2026-12-28 公布）中的初步计划；官方明确提示日期可能调整。",
+      "entries": [
+        { "id": "cn-official-pmi-2027-01", "date": "2027-01-31", "period": "2027年1月" },
+        { "id": "cn-official-pmi-2027-02", "date": "2027-03-01", "period": "2027年2月", "note": "国家统计局官方日程将 2 月采购经理指数月度报告安排在 3 月 1 日发布。" },
+        { "id": "cn-official-pmi-2027-03", "date": "2027-03-31", "period": "2027年3月" },
+        { "id": "cn-official-pmi-2027-04", "date": "2027-04-30", "period": "2027年4月" },
+        { "id": "cn-official-pmi-2027-05", "date": "2027-05-31", "period": "2027年5月" },
+        { "id": "cn-official-pmi-2027-06", "date": "2027-06-30", "period": "2027年6月" },
+        { "id": "cn-official-pmi-2027-07", "date": "2027-07-31", "period": "2027年7月" },
+        { "id": "cn-official-pmi-2027-08", "date": "2027-08-31", "period": "2027年8月" },
+        { "id": "cn-official-pmi-2027-09", "date": "2027-09-30", "period": "2027年9月" },
+        { "id": "cn-official-pmi-2027-10", "date": "2027-10-31", "period": "2027年10月" },
+        { "id": "cn-official-pmi-2027-11", "date": "2027-11-30", "period": "2027年11月" },
+        { "id": "cn-official-pmi-2027-12", "date": "2027-12-31", "period": "2027年12月" }
+      ]
+    },
+    {
+      "type": "cn-gdp",
+      "time": "10:00",
+      "timezone": "Asia/Shanghai",
+      "scheduleUrl": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "scheduleStatus": "国家统计局 2027 年主要统计信息发布日程表（2026-12-28 公布）中的初步计划；官方明确提示日期可能调整。",
+      "entries": [
+        { "id": "cn-gdp-2026-full-year", "date": "2027-01-18", "period": "2026年第四季度及全年" },
+        { "id": "cn-gdp-2027-q1", "date": "2027-04-16", "period": "2027年第一季度" },
+        { "id": "cn-gdp-2027-q2", "date": "2027-07-15", "period": "2027年第二季度及上半年" },
+        { "id": "cn-gdp-2027-q3", "date": "2027-10-20", "period": "2027年第三季度及前三季度" }
       ]
     },
     {
