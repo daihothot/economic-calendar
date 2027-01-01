@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 185,
-  "updatedAt": "2026-12-31T14:26:31.602Z",
+  "revision": 186,
+  "updatedAt": "2027-01-01T06:45:39.872Z",
   "events": {
     "cn-cpi-ppi-2025-12": {
       "revision": 1,
@@ -6499,6 +6499,116 @@
     "us-fed-governor-speech-2026-12-16-bowman": {
       "revision": 1,
       "updatedAt": "2026-12-27T22:11:37.599Z",
+      "actual": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "forecast": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "previous": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      }
+    },
+    "us-fed-governor-speech-2027-01-04-barr": {
+      "revision": 1,
+      "updatedAt": "2027-01-01T06:45:39.872Z",
+      "actual": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "forecast": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "previous": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      }
+    },
+    "us-fed-governor-speech-2027-01-04-cook": {
+      "revision": 1,
+      "updatedAt": "2027-01-01T06:45:39.872Z",
+      "actual": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "forecast": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "previous": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      }
+    },
+    "us-fed-governor-speech-2027-01-06-bowman": {
+      "revision": 1,
+      "updatedAt": "2027-01-01T06:45:39.872Z",
+      "actual": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "forecast": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "previous": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      }
+    },
+    "us-fed-governor-speech-2027-01-06-jefferson": {
+      "revision": 1,
+      "updatedAt": "2027-01-01T06:45:39.872Z",
+      "actual": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "forecast": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      },
+      "previous": {
+        "status": "not-applicable",
+        "lines": [
+          "不适用（此类事件不以单一数值衡量）"
+        ]
+      }
+    },
+    "us-fed-governor-speech-2027-01-07-jefferson": {
+      "revision": 1,
+      "updatedAt": "2027-01-01T06:45:39.872Z",
       "actual": {
         "status": "not-applicable",
         "lines": [
