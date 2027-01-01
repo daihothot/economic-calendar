@@ -82,14 +82,20 @@ test("missing next-year data still fails inside the 120-day window", async () =>
   assert.match(outputOf(result), /missing/);
 });
 
-test("incomplete current-year data still fails", async () => {
-  const result = await runCoverage("2026-09-07", async (fixtureRoot) => {
-    const filePath = path.join(fixtureRoot, "data/events-2026.json");
-    const dataset = JSON.parse(await readFile(filePath, "utf8"));
-    dataset.coverageStatus = "partial";
-    await writeFile(filePath, `${JSON.stringify(dataset)}\n`);
+test("partial current-year data emits a warning but passes", async () => {
+  const result = await runCoverage("2027-01-01");
+  assert.equal(result.code, 0);
+  assert.match(outputOf(result), /::warning::/);
+  assert.match(outputOf(result), /events-2027\.json/);
+  assert.match(outputOf(result), /partial/);
+  assert.match(result.stdout, /Coverage check passed/);
+});
+
+test("missing current-year data still fails", async () => {
+  const result = await runCoverage("2027-01-01", async (fixtureRoot) => {
+    await rm(path.join(fixtureRoot, "data/events-2027.json"));
   });
   assert.notEqual(result.code, 0);
-  assert.match(outputOf(result), /events-2026\.json/);
-  assert.match(outputOf(result), /partial/);
+  assert.match(outputOf(result), /events-2027\.json/);
+  assert.match(outputOf(result), /missing/);
 });

@@ -10,8 +10,11 @@ const availableYears = new Set(project.datasets.map((dataset) => dataset.year));
 const currentYearDataset = project.datasets.find((dataset) => dataset.year === currentYear);
 const nextYearDataset = project.datasets.find((dataset) => dataset.year === nextYear);
 
-if (currentYearDataset && currentYearDataset.coverageStatus !== "complete") {
-  throw new Error(`data/events-${currentYear}.json is still marked ${currentYearDataset.coverageStatus}.`);
+if (!currentYearDataset) {
+  throw new Error(`data/events-${currentYear}.json is missing for the current year.`);
+}
+if (currentYearDataset.coverageStatus !== "complete") {
+  console.log(`::warning::data/events-${currentYear}.json is marked ${currentYearDataset.coverageStatus}; some official annual release schedules are still pending.`);
 }
 
 if (daysUntilNextYear <= 120) {
